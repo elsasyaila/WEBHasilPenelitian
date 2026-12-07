@@ -189,7 +189,7 @@ async function loadFrequency() {
 
   let geojson;
   try {
-    const res = await fetch('/data/baseline/geojson/FrekuensiFMD.geojson');
+    const res = await fetch((import.meta.env.BASE_URL || '/') + 'data/baseline/geojson/FrekuensiFMD.geojson');
     geojson = await res.json();
   } catch (e) {
     return;

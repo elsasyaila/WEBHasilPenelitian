@@ -252,11 +252,12 @@ export function initVisualIndexMap(shell) {
       text: `GeoJSON ${layerKind()} ${period?.label ?? state.periodCode} sedang dimuat.`,
     });
 
+    const BASE = import.meta.env.BASE_URL || '/';
     const indexUrl =
       state.layerType === 'fdi'
-        ? `/data/baseline/geojson/FDI_${state.periodCode}.geojson`
-        : `/data/baseline/geojson/${pid}_${layerKind()}.geojson`;
-    const rgbUrl = `/data/baseline/geojson/${pid}_CUSTOM_RGB.geojson`;
+        ? `${BASE}data/baseline/geojson/FDI_${state.periodCode}.geojson`
+        : `${BASE}data/baseline/geojson/${pid}_${layerKind()}.geojson`;
+    const rgbUrl = `${BASE}data/baseline/geojson/${pid}_CUSTOM_RGB.geojson`;
 
     try {
       const indexGeojson = await loadJson(indexUrl);

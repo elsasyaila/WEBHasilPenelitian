@@ -20,8 +20,9 @@ import {
   computeDailyStats,
   topAccumulationPeriod,
 } from '../../js/data/rainfallProcessor.js';
-const DAILY_CSV = '/data/baseline/csv/ERA5Land_Curah_Hujan_Harian.csv';
-const ACCUM_CSV = '/data/baseline/csv/ERA5Land_Akumulasi_7_30_Hari.csv';
+const BASE = import.meta.env.BASE_URL || '/';
+const DAILY_CSV = BASE + 'data/baseline/csv/ERA5Land_Curah_Hujan_Harian.csv';
+const ACCUM_CSV = BASE + 'data/baseline/csv/ERA5Land_Akumulasi_7_30_Hari.csv';
 
 const dailyChartHost = document.querySelector('[data-daily-chart]');
 const accumChartHost = document.querySelector('[data-accum-chart]');

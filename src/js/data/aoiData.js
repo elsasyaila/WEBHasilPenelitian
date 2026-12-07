@@ -8,7 +8,7 @@
 
 import { loadGeoJson } from './geojsonLoader.js';
 
-const AOI_URL = '/data/baseline/geojson/AOI_Muara_Cisadane.geojson';
+const AOI_URL = (import.meta.env.BASE_URL || '/') + 'data/baseline/geojson/AOI_Muara_Cisadane.geojson';
 
 let cache = null;
 

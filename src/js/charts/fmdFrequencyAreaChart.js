@@ -26,7 +26,7 @@ export async function renderFmdFrequencyAreaChart(host, { onSelectFrequency } = 
 
   let rows = [];
   try {
-    const response = await fetch('/data/baseline/csv/frekuensi_dan_luasan_fmd_6_periode.csv');
+    const response = await fetch((import.meta.env.BASE_URL || '/') + 'data/baseline/csv/frekuensi_dan_luasan_fmd_6_periode.csv');
     const text = await response.text();
     rows = parseCsv(text)
       .map((row) => ({

@@ -99,8 +99,10 @@ export async function loadBaselineGeoJson(category, period) {
     return { status: 'empty', entry: null, geojson: null };
   }
 
-  if (!geometryCache.has(entry.file)) {
-    const request = fetch(entry.file)
+  const fileUrl = (import.meta.env.BASE_URL || '/') + String(entry.file).replace(/^\/+/, '');
+
+  if (!geometryCache.has(fileUrl)) {
+    const request = fetch(fileUrl)
       .then((response) => {
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
         return response.json();
@@ -111,11 +113,11 @@ export async function loadBaselineGeoJson(category, period) {
         geojson: geojson?.features?.length ? geojson : null,
       }))
       .catch((error) => {
-        geometryCache.delete(entry.file);
+        geometryCache.delete(fileUrl);
         return { status: 'error', entry, geojson: null, error };
       });
 
-    geometryCache.set(entry.file, request);
+    geometryCache.set(fileUrl, request);
   }
 
   return geometryCache.get(entry.file);
