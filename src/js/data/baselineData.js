@@ -120,5 +120,5 @@ export async function loadBaselineGeoJson(category, period) {
     geometryCache.set(fileUrl, request);
   }
 
-  return geometryCache.get(entry.file);
+  return geometryCache.get(fileUrl);
 }
