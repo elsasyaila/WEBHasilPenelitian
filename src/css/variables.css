@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+:root {
+  /* Palet inti */
+  --navy-900: #061825;
+  --navy-800: #0b2239;
+  --navy-700: #12324d;
+  --navy-600: #1a4463;
+  --blue-600: #1b5e8c;
+  --blue-500: #2b7cb0;
+  --teal-700: #0a636c;
+  --teal-600: #0e7c86;
+  --teal-500: #149aa4;
+
+  /* Netral */
+  --ink: #0f2434;
+  --text: #1c3446;
+  --muted: #5c7185;
+  --muted-soft: #8499aa;
+  --line: #e2e8ee;
+  --line-strong: #cdd8e2;
+  --surface: #ffffff;
+  --canvas: #f5f7f9;
+  --canvas-2: #eef2f5;
+  --teal-wash: #eaf4f5;
+  --blue-wash: #edf3f8;
+  --amber-wash: #fbf3e6;
+  --amber-ink: #8a5a17;
+
+  /* Tipografi */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Spasi 4px scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 32px;
+  --space-8: 40px;
+  --space-9: 56px;
+
+  /* Radius */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius: 10px;
+  --radius-lg: 14px;
+
+  /* Layout */
+  --sidebar-w: 256px;
+  --topbar-h: 68px;
+  --content-max: 1520px;
+
+  /* Elevasi tipis */
+  --shadow-sm: 0 1px 2px rgba(11, 34, 57, 0.05);
+  --shadow-md: 0 8px 24px -16px rgba(11, 34, 57, 0.28);
+
+  --ease: 160ms ease;
+}

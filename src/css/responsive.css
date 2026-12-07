@@ -1,0 +1,260 @@
+/* ==========================================================================
+   Adaptasi tata letak: desktop lebar, tablet, mobile
+   ========================================================================== */
+
+@media (max-width: 1360px) {
+  .page__inner {
+    padding: var(--space-6) var(--space-6) var(--space-9);
+    gap: var(--space-6);
+  }
+
+  .hero {
+    gap: var(--space-6);
+    padding: var(--space-6);
+  }
+
+  .module-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 1180px) {
+  .grid--stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .grid--split,
+  .doc-split,
+  .upload-layout,
+  .method-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .grid--3,
+  .grid--4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero__aside {
+    max-width: 460px;
+  }
+
+  .method-aside {
+    position: static;
+  }
+
+  .period-rail {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .period-cell:nth-child(3n) {
+    border-right: 0;
+  }
+
+  .period-cell:nth-child(-n + 3) {
+    border-bottom: 1px solid var(--line);
+  }
+
+  .topbar__status .status-item:last-child {
+    display: none;
+  }
+}
+
+/* Tablet & mobile: sidebar menjadi drawer --------------------------------- */
+
+@media (max-width: 1024px) {
+  .app {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .sidebar {
+    position: fixed;
+    inset: 0 auto 0 0;
+    width: 280px;
+    transform: translateX(-100%);
+    transition: transform 220ms ease;
+    box-shadow: 0 0 40px rgba(6, 24, 37, 0.4);
+  }
+
+  body.nav-open .sidebar {
+    transform: translateX(0);
+  }
+
+  .scrim {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 35;
+    background: rgba(6, 24, 37, 0.45);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 200ms ease, visibility 200ms ease;
+  }
+
+  body.nav-open .scrim {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  body.nav-open {
+    overflow: hidden;
+  }
+
+  .topbar {
+    padding: 0 var(--space-5);
+  }
+
+  .topbar__menu {
+    display: inline-flex;
+  }
+
+  .page__inner {
+    padding: var(--space-5) var(--space-5) var(--space-8);
+  }
+
+  .rain-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 860px) {
+  .topbar__status {
+    gap: var(--space-4);
+  }
+
+  .user-chip__meta {
+    display: none;
+  }
+
+  .period-bar__spacer {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .viz--tall {
+    min-height: 360px;
+  }
+}
+
+@media (max-width: 720px) {
+  :root {
+    --topbar-h: 60px;
+  }
+
+  .grid--stats,
+  .grid--2,
+  .grid--3,
+  .grid--4,
+  .module-grid,
+  .rain-summary {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .stat__value {
+    font-size: 24px;
+  }
+
+  .page-head__title {
+    font-size: 23px;
+  }
+
+  .page__inner {
+    padding: var(--space-4) var(--space-4) var(--space-8);
+    gap: var(--space-5);
+  }
+
+  .topbar {
+    padding: 0 var(--space-4);
+    gap: var(--space-3);
+  }
+
+  .topbar__status {
+    display: none;
+  }
+
+  .hero {
+    padding: var(--space-5);
+    gap: var(--space-5);
+  }
+
+  .hero__title {
+    font-size: 24px;
+    max-width: none;
+  }
+
+  .period-rail {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .period-cell:nth-child(3n) {
+    border-right: 1px solid var(--line);
+  }
+
+  .period-cell:nth-child(2n) {
+    border-right: 0;
+  }
+
+  .period-cell {
+    border-bottom: 1px solid var(--line);
+  }
+
+  .period-cell:nth-last-child(-n + 2) {
+    border-bottom: 0;
+  }
+
+  .form-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .panel__head,
+  .panel__body,
+  .viz {
+    padding: var(--space-4);
+  }
+
+  .map-shell__canvas {
+    min-height: 320px;
+  }
+
+  .empty {
+    min-height: 180px;
+    padding: var(--space-5);
+  }
+
+  .toast-stack {
+    left: var(--space-4);
+    right: var(--space-4);
+    bottom: var(--space-4);
+  }
+
+  .toast {
+    max-width: none;
+  }
+
+  .doc-foot {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  .stat {
+    padding: var(--space-4);
+  }
+
+  .empty__text {
+    max-width: none;
+  }
+
+  .map-shell__overlay {
+    inset: var(--space-3);
+  }
+
+  .map-shell__overlay > * {
+    max-width: none;
+  }
+}

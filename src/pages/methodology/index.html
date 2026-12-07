@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Metodologi — Cisadane Research Dashboard</title>
+    <meta
+      name="description"
+      content="Metodologi penelitian: pendekatan campuran konvergen, pengolahan citra Sentinel-2, analisis spasial-temporal, dan integrasi data UAV, ERA5-Land, dan wawancara."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script type="module" src="/src/pages/methodology/methodology.js"></script>
+  </head>
+  <body data-page="methodology">
+    <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+    <div class="app">
+      <aside class="sidebar" id="sidebar" data-sidebar aria-label="Navigasi dan identitas aplikasi"></aside>
+      <div class="scrim" data-scrim></div>
+
+      <div class="app__body">
+        <header class="topbar" data-topbar></header>
+
+        <main class="page" id="main">
+          <div class="page__inner">
+            <header class="page-head page-head--research">
+              <p class="eyebrow">Penelitian · Metodologi</p>
+              <h1 class="page-head__title">Metodologi Penelitian</h1>
+              <p class="page-head__desc">
+                Pendekatan terintegrasi yang menggabungkan penginderaan jauh satelit serta perspektif
+                sosial-lingkungan untuk mengkaji dinamika spasial-temporal potensi sampah laut terapung
+                (Floating Marine Debris/FMD) di Muara Cisadane.
+              </p>
+              <div class="method-hero-facts">
+                <div class="method-hero-fact"><span>Area penelitian</span><strong>Muara Cisadane, Kabupaten Tangerang, Banten</strong></div>
+                <div class="method-hero-fact"><span>Pendekatan</span><strong>Convergent Mixed Methods (dominan kuantitatif)</strong></div>
+                <div class="method-hero-fact"><span>Kuantitatif</span><strong>Analisis spasial-temporal penginderaan jauh</strong></div>
+                <div class="method-hero-fact"><span>Kualitatif</span><strong>Wawancara semi-terstruktur</strong></div>
+                <div class="method-hero-fact"><span>Periode pengamatan</span><strong>2017, 2021, dan 2026 (Juli &amp; Oktober)</strong></div>
+              </div>
+            </header>
+
+            <div class="method-layout">
+              <div>
+                <!-- 01 Research Design -->
+                <section class="method-section" id="desain-penelitian">
+                  <div class="method-section__head">
+                    <span class="method-section__num">01</span>
+                    <h2 class="method-section__title">Convergent Mixed-Methods Design</h2>
+                  </div>
+                  <p>
+                    Penelitian menggunakan pendekatan metode campuran dengan rancangan campuran
+                    konvergen (convergent mixed methods) yang didominasi pendekatan kuantitatif.
+                    Kedua pendekatan dianalisis dengan prosedur masing-masing, kemudian dibandingkan
+                    dan diintegrasikan pada tahap interpretasi hasil.
+                  </p>
+                  <div class="design-grid">
+                    <div class="design-card design-card--quant">
+                      <div class="design-card__head">
+                        <span class="design-card__tag">A · Kuantitatif</span>
+                        <h3 class="design-card__title">Analisis Spasial-Temporal Penginderaan Jauh</h3>
+                      </div>
+                      <ul>
+                        <li>Identifikasi kandidat Floating Marine Debris (FMD).</li>
+                        <li>Analisis distribusi spasial.</li>
+                        <li>Perhitungan luas nominal.</li>
+                        <li>Analisis perubahan spasial-temporal.</li>
+                        <li>Analisis frekuensi kemunculan.</li>
+                      </ul>
+                      <div class="design-card__meta">
+                        <span>Sumber utama: Citra Sentinel-2 Level-2A</span>
+                        <span>Perangkat: ArcGIS Pro</span>
+                      </div>
+                    </div>
+                    <div class="design-card design-card--qual">
+                      <div class="design-card__head">
+                        <span class="design-card__tag">B · Kualitatif</span>
+                        <h3 class="design-card__title">Wawancara Semi-Terstruktur</h3>
+                      </div>
+                      <ul>
+                        <li>Persepsi masyarakat terhadap keberadaan sampah laut.</li>
+                        <li>Pengalaman nelayan.</li>
+                        <li>Kondisi sosial-ekonomi masyarakat pesisir.</li>
+                        <li>Perubahan lingkungan muara.</li>
+                        <li>Keterlibatan masyarakat.</li>
+                        <li>Pengelolaan sampah oleh pemangku kepentingan.</li>
+                      </ul>
+                      <div class="design-card__meta">
+                        <span>Metode: Wawancara semi-terstruktur</span>
+                        <span>Analisis: Analisis tematik</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="integration-band">
+                    <div class="integration-band__arrow">↓</div>
+                    <div class="integration-band__box">
+                      <span class="integration-band__label">Integrated Research Findings</span>
+                      <p>
+                        Integrasi bersifat deskriptif dan tidak dimaksudkan untuk membuktikan hubungan
+                        sebab-akibat.
+                      </p>
+                    </div>
+                  </div>
+                </section>
+
+                <!-- 02 Study Area -->
+                <section class="method-section" id="lokasi-penelitian">
+                  <div class="method-section__head">
+                    <span class="method-section__num">02</span>
+                    <h2 class="method-section__title">Study Area: Cisadane Estuary</h2>
+                  </div>
+                  <p>
+                    Lokasi penelitian berada di Mulut Muara Cisadane, Kabupaten Tangerang, Provinsi
+                    Banten. Wilayah ini merupakan kawasan pertemuan Sungai Cisadane dan Laut Jawa.
+                  </p>
+                  <p>
+                    Batas Area of Interest (AOI) digunakan secara konsisten pada seluruh periode
+                    pengamatan agar hasil identifikasi, klasifikasi, dan perhitungan luas kandidat
+                    FMD dapat dibandingkan pada cakupan geografis yang sama.
+                  </p>
+                  <div class="study-area-box">
+                    <div class="study-area-box__map" id="study-area-map" aria-label="Peta lokasi penelitian dan batas Area of Interest (AOI)"></div>
+                    <div class="study-area-box__legend">
+                      <div class="legend-row"><span class="legend-swatch legend-swatch--aoi"></span>Batas Area of Interest (AOI)</div>
+                      <div class="legend-row"><span class="legend-swatch legend-swatch--water"></span>Perairan pesisir</div>
+                      <div class="legend-row"><span class="legend-swatch legend-swatch--land"></span>Daratan / kawasan muara</div>
+                    </div>
+                  </div>
+                  <div class="page-head__actions">
+                    <a class="btn btn--ghost btn--sm" href="/fmd/">Buka modul Sebaran FMD</a>
+                  </div>
+                </section>
+
+                <!-- 03 Observation Periods -->
+                <section class="method-section" id="periode-pengamatan">
+                  <div class="method-section__head">
+                    <span class="method-section__num">03</span>
+                    <h2 class="method-section__title">Six Observation Periods</h2>
+                  </div>
+                  <p>
+                    Penelitian menggunakan enam periode pengamatan citra Sentinel-2. Pemilihan citra
+                    mempertimbangkan tanggal perekaman, ketersediaan kanal spektral, kondisi tutupan
+                    awan, dan kualitas piksel pada wilayah penelitian.
+                  </p>
+                  <div class="period-grid">
+                    <div class="period-group">
+                      <div class="period-group__year">2017</div>
+                      <div class="period-group__cells">
+                        <a class="period-pill" href="/temporal/">Juli 2017 <span class="period-pill__code">J17</span></a>
+                        <a class="period-pill" href="/temporal/">Oktober 2017 <span class="period-pill__code">O17</span></a>
+                      </div>
+                    </div>
+                    <div class="period-group">
+                      <div class="period-group__year">2021</div>
+                      <div class="period-group__cells">
+                        <a class="period-pill" href="/temporal/">Juli 2021 <span class="period-pill__code">J21</span></a>
+                        <a class="period-pill" href="/temporal/">Oktober 2021 <span class="period-pill__code">O21</span></a>
+                      </div>
+                    </div>
+                    <div class="period-group">
+                      <div class="period-group__year">2026</div>
+                      <div class="period-group__cells">
+                        <a class="period-pill" href="/temporal/">Juli 2026 <span class="period-pill__code">J26</span></a>
+                        <a class="period-pill" href="/temporal/">Oktober 2026 <span class="period-pill__code">O26</span></a>
+                      </div>
+                    </div>
+                  </div>
+                  <p class="method-note">
+                    Setiap tahun memiliki dua titik pengamatan: July Observation dan October Observation.
+                    Lihat hasil per periode pada modul Analisis Temporal dan Sebaran FMD.
+                  </p>
+                </section>
+
+                <!-- 04 Data Sources -->
+                <section class="method-section" id="sumber-data">
+                  <div class="method-section__head">
+                    <span class="method-section__num">04</span>
+                    <h2 class="method-section__title">Research Data Sources</h2>
+                  </div>
+                  <p>
+                    Data penelitian dikelompokkan menjadi sumber data utama dan pendukung.
+                  </p>
+                  <div class="source-grid">
+                    <div class="source-card">
+                      <div class="source-card__icon source-card__icon--blue">S2</div>
+                      <div class="source-card__body">
+                        <h3 class="source-card__title">Sentinel-2 Level-2A</h3>
+                        <span class="source-card__tag">Data sekunder · Copernicus Data Space Ecosystem</span>
+                        <p>Sumber utama analisis kuantitatif: perhitungan indeks spektral, identifikasi kandidat FMD, analisis distribusi dan perubahan spasial-temporal.</p>
+                      </div>
+                    </div>
+                    <div class="source-card">
+                      <div class="source-card__icon source-card__icon--teal">AOI</div>
+                      <div class="source-card__body">
+                        <h3 class="source-card__title">Data Spasial dan AOI</h3>
+                        <span class="source-card__tag">Data sekunder</span>
+                        <p>Penentuan batas wilayah penelitian, pembatasan area analisis, pemisahan wilayah perairan dan daratan.</p>
+                      </div>
+                    </div>
+                    <div class="source-card">
+                      <div class="source-card__icon source-card__icon--amber">UAV</div>
+                      <div class="source-card__body">
+                        <h3 class="source-card__title">Data UAV</h3>
+                        <span class="source-card__tag">Data primer · 17 November 2026</span>
+                        <p>Ortomosaik 1,73 cm/piksel dan DEM 3,47 cm/piksel. Mengamati kondisi permukaan, karakteristik vegetasi, batas daratan-perairan, dan kondisi fisik kawasan muara.</p>
+                      </div>
+                    </div>
+                    <div class="source-card">
+                      <div class="source-card__icon source-card__icon--blue">ERA</div>
+                      <div class="source-card__body">
+                        <h3 class="source-card__title">Curah Hujan ERA5-Land</h3>
+                        <span class="source-card__tag">Data sekunder</span>
+                        <p>Akumulasi curah hujan 7 hari dan 30 hari sebelum pengambilan citra; konteks meteorologi pada setiap periode pengamatan.</p>
+                      </div>
+                    </div>
+                    <div class="source-card">
+                      <div class="source-card__icon source-card__icon--teal">INT</div>
+                      <div class="source-card__body">
+                        <h3 class="source-card__title">Data Wawancara</h3>
+                        <span class="source-card__tag">Data primer · 7 informan</span>
+                        <p>3 masyarakat pesisir, 2 nelayan, 2 perwakilan UPTD Bendung Cisadane. Wawancara semi-terstruktur dengan pemilihan informan purposif.</p>
+                      </div>
+                    </div>
+                    <div class="source-card">
+                      <div class="source-card__icon source-card__icon--amber">GC</div>
+                      <div class="source-card__body">
+                        <h3 class="source-card__title">Ground Check &amp; Dokumentasi Lapangan</h3>
+                        <span class="source-card__tag">Data primer</span>
+                        <p>Informasi kondisi lapangan, dokumentasi keberadaan sampah, kegiatan wawancara, serta pengumpulan, pemilahan, dan pengangkutan sampah.</p>
+                      </div>
+                    </div>
+                    <div class="source-card">
+                      <div class="source-card__icon source-card__icon--blue">LIT</div>
+                      <div class="source-card__body">
+                        <h3 class="source-card__title">Literatur Ilmiah</h3>
+                        <span class="source-card__tag">Data sekunder</span>
+                        <p>Landasan teori, dasar pemilihan metode, dan interpretasi hasil penelitian.</p>
+                      </div>
+                    </div>
+                  </div>
+                </section>
+
+                <!-- 05 Remote Sensing Processing -->
+                <section class="method-section" id="pengolahan-citra">
+                  <div class="method-section__head">
+                    <span class="method-section__num">05</span>
+                    <h2 class="method-section__title">Remote Sensing Processing</h2>
+                  </div>
+                  <p>Bagian paling penting dari metodologi penelitian: pengolahan citra Sentinel-2 secara bertahap.</p>
+
+                  <div class="stage">
+                    <div class="stage__head">
+                      <span class="stage__num">Tahap 1</span>
+                      <h3 class="stage__title">Satellite Image Acquisition</h3>
+                    </div>
+                    <p>Citra Sentinel-2 Level-2A diperoleh melalui Copernicus Data Space Ecosystem. Diperiksa metadata citra, tanggal perekaman, sistem koordinat, resolusi spasial, ketersediaan band spektral, dan kondisi tutupan awan.</p>
+                  </div>
+
+                  <div class="stage">
+                    <div class="stage__head">
+                      <span class="stage__num">Tahap 2</span>
+                      <h3 class="stage__title">Image Pre-processing</h3>
+                    </div>
+                    <ul>
+                      <li>Pemotongan citra berdasarkan AOI.</li>
+                      <li>Penyelarasan raster.</li>
+                      <li>Resampling resolusi.</li>
+                      <li>Pemeriksaan reflektansi.</li>
+                      <li>Masking piksel daratan.</li>
+                      <li>Masking awan dan bayangan awan.</li>
+                      <li>Pemisahan piksel yang tidak valid atau tidak teramati.</li>
+                    </ul>
+                    <div class="param-grid">
+                      <div class="param-cell"><span class="param-cell__key">Resolusi analisis</span><span class="param-cell__val">20 meter</span></div>
+                      <div class="param-cell"><span class="param-cell__key">Sistem koordinat</span><span class="param-cell__val">WGS 84 / UTM Zona 48S</span></div>
+                      <div class="param-cell"><span class="param-cell__key">Masking</span><span class="param-cell__val">Scene Classification Layer (SCL) dan batas perairan</span></div>
+                    </div>
+                  </div>
+
+                  <div class="stage">
+                    <div class="stage__head">
+                      <span class="stage__num">Tahap 3</span>
+                      <h3 class="stage__title">Spectral Index Calculation</h3>
+                    </div>
+                    <div class="index-grid">
+                      <div class="index-card index-card--fdi">
+                        <h4 class="index-card__title">FDI — Floating Debris Index</h4>
+                        <p>Indeks utama identifikasi anomali spektral material terapung.</p>
+                        <span class="index-card__bands">Band 6, Band 8, Band 11</span>
+                      </div>
+                      <div class="index-card index-card--ndvi">
+                        <h4 class="index-card__title">NDVI — Normalized Difference Vegetation Index</h4>
+                        <p>Indeks pendukung untuk menginterpretasikan karakteristik vegetasi.</p>
+                        <span class="index-card__bands">Band 8, Band 4</span>
+                      </div>
+                      <div class="index-card index-card--ndwi">
+                        <h4 class="index-card__title">NDWI — Normalized Difference Water Index</h4>
+                        <p>Indeks pendukung untuk menginterpretasikan karakteristik badan air dan batas perairan.</p>
+                        <span class="index-card__bands">Band 3, Band 8</span>
+                      </div>
+                    </div>
+                    <table class="method-table">
+                      <thead>
+                        <tr><th>Band</th><th>Spektrum</th><th>Fungsi</th></tr>
+                      </thead>
+                      <tbody>
+                        <tr><td>B3</td><td>Green</td><td>NDWI</td></tr>
+                        <tr><td>B4</td><td>Red</td><td>NDVI</td></tr>
+                        <tr><td>B6</td><td>Red Edge 2</td><td>FDI</td></tr>
+                        <tr><td>B8</td><td>NIR</td><td>FDI, NDVI, NDWI</td></tr>
+                        <tr><td>B11</td><td>SWIR1</td><td>FDI</td></tr>
+                      </tbody>
+                    </table>
+                    <p class="method-note">Seluruh raster diselaraskan pada resolusi analisis 20 meter.</p>
+                  </div>
+
+                  <div class="stage">
+                    <div class="stage__head">
+                      <span class="stage__num">Tahap 4</span>
+                      <h3 class="stage__title">Candidate FMD Identification</h3>
+                    </div>
+                    <div class="threshold-box">
+                      <div class="threshold-box__label">Operational FMD Identification Threshold</div>
+                      <div class="threshold-box__value">FDI &gt; 0,10</div>
+                      <p>Terapkan hanya pada piksel perairan yang memenuhi persyaratan kualitas pengamatan.</p>
+                    </div>
+                    <div class="category-grid">
+                      <div class="category-cell category-cell--yes">
+                        <div class="category-cell__title">FDI &gt; 0,10 pada piksel valid</div>
+                        <div class="category-cell__desc">Kandidat berdasarkan ambang FDI.</div>
+                      </div>
+                      <div class="category-cell category-cell--no">
+                        <div class="category-cell__title">FDI ≤ 0,10 pada piksel valid</div>
+                        <div class="category-cell__desc">Tidak memenuhi ambang kandidat yang digunakan.</div>
+                      </div>
+                      <div class="category-cell category-cell--nodata">
+                        <div class="category-cell__title">Piksel tidak valid / tidak teramati</div>
+                        <div class="category-cell__desc">NoData.</div>
+                      </div>
+                    </div>
+                    <div class="callout callout--warn">
+                      <span class="callout__icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 4 3 20h18L12 4Z"/><path d="M12 10v4"/><path d="M12 17h.01"/></svg>
+                      </span>
+                      <p>
+                        Ambang FDI &gt; 0,10 merupakan kriteria operasional penelitian, bukan standar
+                        universal untuk mendeteksi sampah plastik. Hasil identifikasi menunjukkan
+                        area dengan anomali spektral yang berpotensi berkaitan dengan material
+                        terapung dan tidak secara langsung mengonfirmasi jenis atau komposisi material.
+                      </p>
+                    </div>
+                  </div>
+                </section>
+
+                <!-- 06 Spatial-Temporal Analysis -->
+                <section class="method-section" id="analisis-spasial-temporal">
+                  <div class="method-section__head">
+                    <span class="method-section__num">06</span>
+                    <h2 class="method-section__title">Spatial and Temporal Analysis</h2>
+                  </div>
+                  <div class="analysis-grid">
+                    <div class="analysis-card">
+                      <h3 class="analysis-card__title">A · Spatial Distribution</h3>
+                      <p>Menganalisis lokasi dan pola distribusi kandidat FMD berdasarkan hasil klasifikasi citra Sentinel-2.</p>
+                      <span class="analysis-card__out">Output: peta distribusi per periode</span>
+                    </div>
+                    <div class="analysis-card">
+                      <h3 class="analysis-card__title">B · Nominal Area Calculation</h3>
+                      <p>Menghitung luas nominal berdasarkan jumlah piksel yang memenuhi kriteria FDI.</p>
+                      <span class="analysis-card__out">Resolusi: 20 m × 20 m = 400 m² = 0,04 ha per piksel</span>
+                      <span class="analysis-card__out">Output: luas nominal per periode (ha)</span>
+                      <p class="method-note">Luas nominal merupakan luas piksel yang memenuhi kriteria spektral, bukan pengukuran luas fisik sampah yang terkonfirmasi.</p>
+                    </div>
+                    <div class="analysis-card">
+                      <h3 class="analysis-card__title">C · Temporal Change Analysis</h3>
+                      <p>Membandingkan perubahan luas nominal kandidat FMD: Juli terhadap Oktober pada tahun yang sama, serta antarperiode 2017, 2021, dan 2026.</p>
+                      <span class="analysis-card__out">Output: grafik perubahan, selisih, persentase, peta perubahan</span>
+                    </div>
+                    <div class="analysis-card">
+                      <h3 class="analysis-card__title">D · Detection Frequency Analysis</h3>
+                      <p>Menghitung frekuensi kemunculan kandidat FMD pada lokasi piksel yang sama selama enam periode pengamatan.</p>
+                      <span class="analysis-card__out">Output: peta frekuensi, jumlah pengamatan valid, persentase kemunculan</span>
+                      <p class="method-note">Frekuensi kemunculan yang tinggi menunjukkan lokasi yang berulang kali memenuhi kriteria spektral pada pengamatan valid. Hal tersebut tidak secara langsung membuktikan bahwa material yang sama tetap berada atau terakumulasi secara permanen di lokasi tersebut.</p>
+                    </div>
+                  </div>
+                </section>
+
+                <!-- 07 Environmental Context -->
+                <section class="method-section" id="konteks-lingkungan">
+                  <div class="method-section__head">
+                    <span class="method-section__num">07</span>
+                    <h2 class="method-section__title">Environmental Context Analysis</h2>
+                  </div>
+                  <div class="env-grid">
+                    <div class="env-card">
+                      <h3 class="env-card__title">A · Rainfall Analysis — ERA5-Land</h3>
+                      <ul>
+                        <li>Akumulasi hujan 7 hari.</li>
+                        <li>Akumulasi hujan 30 hari.</li>
+                        <li>Perbandingan kondisi hujan pada enam periode.</li>
+                      </ul>
+                      <p class="method-note">Data curah hujan digunakan sebagai konteks lingkungan untuk membantu interpretasi hasil pengamatan. Bukan hubungan sebab-akibat langsung.</p>
+                      <a class="btn btn--ghost btn--sm" href="/rainfall/">Buka modul Curah Hujan</a>
+                    </div>
+                    <div class="env-card">
+                      <h3 class="env-card__title">B · UAV Visual Interpretation</h3>
+                      <ul>
+                        <li>Ortomosaik.</li>
+                        <li>DEM.</li>
+                        <li>Karakteristik vegetasi.</li>
+                        <li>Batas daratan dan perairan.</li>
+                        <li>Kondisi fisik kawasan muara.</li>
+                      </ul>
+                      <p class="method-note">
+                        Data UAV yang diambil pada 17 November 2026 digunakan sebagai referensi visual kondisi fisik wilayah penelitian. Karena perbedaan waktu akuisisi dengan citra Sentinel-2, UAV tidak digunakan sebagai validasi langsung hasil identifikasi FMD pada setiap periode pengamatan.
+                      </p>
+                    </div>
+                  </div>
+                </section>
+
+                <!-- 08 Qualitative -->
+                <section class="method-section" id="analisis-kualitatif">
+                  <div class="method-section__head">
+                    <span class="method-section__num">08</span>
+                    <h2 class="method-section__title">Qualitative Research Process</h2>
+                  </div>
+                  <p>Metode wawancara semi-terstruktur dengan teknik purposive sampling.</p>
+                  <div class="informant-grid">
+                    <div class="informant-cell"><span class="informant-cell__num">3</span><span class="informant-cell__label">Masyarakat pesisir</span></div>
+                    <div class="informant-cell"><span class="informant-cell__num">2</span><span class="informant-cell__label">Nelayan</span></div>
+                    <div class="informant-cell"><span class="informant-cell__num">2</span><span class="informant-cell__label">Perwakilan UPTD Bendung Cisadane</span></div>
+                  </div>
+                  <h3 class="sub-title">Tahapan analisis tematik</h3>
+                  <div class="theme-steps">
+                    <div class="theme-step"><span class="theme-step__num">1</span><div><strong>Data Familiarization</strong><p>Membaca dan memahami hasil wawancara secara menyeluruh.</p></div></div>
+                    <div class="theme-step"><span class="theme-step__num">2</span><div><strong>Coding</strong><p>Menandai pernyataan penting yang relevan dengan fokus penelitian.</p></div></div>
+                    <div class="theme-step"><span class="theme-step__num">3</span><div><strong>Theme Development</strong><p>Mengelompokkan kode berdasarkan kesamaan makna dan tema.</p></div></div>
+                    <div class="theme-step"><span class="theme-step__num">4</span><div><strong>Interpretation</strong><p>Menafsirkan tema berdasarkan pengalaman informan dan tujuan penelitian.</p></div></div>
+                    <div class="theme-step"><span class="theme-step__num">5</span><div><strong>Results Presentation</strong><p>Menyusun uraian deskriptif dan kutipan wawancara yang relevan.</p></div></div>
+                  </div>
+                  <h3 class="sub-title">Tema kajian</h3>
+                  <div class="theme-chips">
+                    <span class="theme-chip">Keberadaan dan transportasi sampah</span>
+                    <span class="theme-chip">Kondisi sosial-ekonomi</span>
+                    <span class="theme-chip">Perubahan lingkungan pesisir</span>
+                    <span class="theme-chip">Keterlibatan masyarakat</span>
+                    <span class="theme-chip">Pengelolaan sampah</span>
+                  </div>
+                  <div class="page-head__actions">
+                    <a class="btn btn--ghost btn--sm" href="/interview/">Buka modul Wawancara</a>
+                  </div>
+                </section>
+
+                <!-- 09 Data Integration -->
+                <section class="method-section" id="integrasi-data">
+                  <div class="method-section__head">
+                    <span class="method-section__num">09</span>
+                    <h2 class="method-section__title">Convergent Data Integration</h2>
+                  </div>
+                  <div class="integration-flow">
+                    <div class="integration-col integration-col--quant">
+                      <div class="integration-col__head">Jalur kuantitatif</div>
+                      <div class="integration-node">Sentinel-2</div>
+                      <div class="integration-arrow">↓</div>
+                      <div class="integration-node">Indeks Spektral</div>
+                      <div class="integration-arrow">↓</div>
+                      <div class="integration-node">Identifikasi Kandidat FMD</div>
+                      <div class="integration-arrow">↓</div>
+                      <div class="integration-node">Analisis Spasial-Temporal</div>
+                    </div>
+                    <div class="integration-col integration-col--qual">
+                      <div class="integration-col__head">Jalur kualitatif</div>
+                      <div class="integration-node">Wawancara</div>
+                      <div class="integration-arrow">↓</div>
+                      <div class="integration-node">Transkripsi</div>
+                      <div class="integration-arrow">↓</div>
+                      <div class="integration-node">Coding</div>
+                      <div class="integration-arrow">↓</div>
+                      <div class="integration-node">Analisis Tematik</div>
+                    </div>
+                    <div class="integration-col integration-col--support">
+                      <div class="integration-col__head">Data pendukung</div>
+                      <div class="integration-node">ERA5-Land</div>
+                      <div class="integration-node">UAV</div>
+                      <div class="integration-node">Ground Check</div>
+                      <div class="integration-node">Dokumentasi Lapangan</div>
+                    </div>
+                  </div>
+                  <div class="integration-meet">
+                    <span class="integration-meet__label">Integrated Interpretation</span>
+                    <ul>
+                      <li>Hasil pemetaan menggambarkan pola spasial-temporal lokasi yang memenuhi kriteria kandidat FMD.</li>
+                      <li>Hasil wawancara memberikan informasi pengalaman dan persepsi masyarakat.</li>
+                      <li>Data curah hujan memberikan konteks kondisi meteorologi.</li>
+                      <li>Data UAV membantu memahami kondisi fisik kawasan muara.</li>
+                      <li>Seluruh informasi digunakan secara bersama untuk memberikan pemahaman yang lebih komprehensif.</li>
+                    </ul>
+                    <p class="method-note">
+                      Integrasi hasil tidak digunakan untuk membuktikan hubungan sebab-akibat antara perubahan distribusi kandidat FMD dengan kondisi sosial-ekonomi atau kesehatan masyarakat.
+                    </p>
+                  </div>
+                </section>
+
+                <!-- 10 Workflow -->
+                <section class="method-section" id="alur-penelitian">
+                  <div class="method-section__head">
+                    <span class="method-section__num">10</span>
+                    <h2 class="method-section__title">Alur Penelitian</h2>
+                  </div>
+                  <p class="method-note">Penelitian ini dilaksanakan melalui tahapan persiapan, pengumpulan data, pengolahan, analisis, integrasi hasil, dan penyajian melalui dashboard sistem informasi geospasial. Pendekatan kuantitatif digunakan untuk mengidentifikasi dan menganalisis dinamika spasial-temporal kandidat Floating Marine Debris (FMD), sedangkan pendekatan kualitatif digunakan untuk memahami perspektif sosial-lingkungan masyarakat di sekitar Muara Cisadane.</p>
+
+                  <div class="research-flow" data-research-flow>
+                    <div class="research-flow__node research-flow__node--start">MULAI</div>
+                    <div class="research-flow__arrow"></div>
+
+                    <button class="flow-stage flow-stage--prep" type="button" data-stage="1" aria-expanded="false">
+                      <span class="flow-stage__num">01</span>
+                      <span class="flow-stage__title">Persiapan</span>
+                      <span class="flow-stage__desc">Studi literatur, penentuan AOI, dan pengumpulan data.</span>
+                      <span class="flow-stage__out">Luaran: data penelitian siap digunakan</span>
+                    </button>
+
+                    <div class="research-flow__arrow"></div>
+
+                    <div class="research-flow__branch">
+                      <div class="research-flow__track research-flow__track--quant">
+                        <div class="research-flow__track-head">Jalur 1 — Kuantitatif dan Analisis Data Pendukung</div>
+                        <button class="flow-stage flow-stage--quant" type="button" data-stage="2" aria-expanded="false">
+                          <span class="flow-stage__num">02</span>
+                          <span class="flow-stage__title">Pra-pengolahan Citra Sentinel-2</span>
+                          <span class="flow-stage__desc">Pemeriksaan reflektansi, metadata, pemotongan AOI, masking, dan penyelarasan raster.</span>
+                          <span class="flow-stage__out">Luaran: citra siap perhitungan indeks</span>
+                        </button>
+                        <div class="research-flow__arrow research-flow__arrow--sm"></div>
+                        <button class="flow-stage flow-stage--quant" type="button" data-stage="3" aria-expanded="false">
+                          <span class="flow-stage__num">03</span>
+                          <span class="flow-stage__title">Perhitungan Indeks Spektral</span>
+                          <span class="flow-stage__desc">FDI, NDVI, dan NDWI menggunakan Raster Calculator.</span>
+                          <span class="flow-stage__out">Luaran: raster FDI, NDVI, NDWI</span>
+                        </button>
+                        <div class="research-flow__arrow research-flow__arrow--sm"></div>
+                        <button class="flow-stage flow-stage--quant" type="button" data-stage="4" aria-expanded="false">
+                          <span class="flow-stage__num">04</span>
+                          <span class="flow-stage__title">Klasifikasi dan Identifikasi Kandidat FMD</span>
+                          <span class="flow-stage__desc">Penerapan ambang FDI &gt; 0,10 pada piksel perairan valid.</span>
+                          <span class="flow-stage__out">Luaran: peta kandidat FMD enam periode</span>
+                        </button>
+                        <div class="research-flow__arrow research-flow__arrow--sm"></div>
+                        <button class="flow-stage flow-stage--quant" type="button" data-stage="5" aria-expanded="false">
+                          <span class="flow-stage__num">05</span>
+                          <span class="flow-stage__title">Pemeriksaan Visual Menggunakan UAV</span>
+                          <span class="flow-stage__desc">Interpretasi ortomosaik dan DEM sebagai referensi visual.</span>
+                          <span class="flow-stage__out">Luaran: informasi kondisi fisik muara</span>
+                        </button>
+                        <div class="research-flow__arrow research-flow__arrow--sm"></div>
+                        <button class="flow-stage flow-stage--quant" type="button" data-stage="6" aria-expanded="false">
+                          <span class="flow-stage__num">06</span>
+                          <span class="flow-stage__title">Analisis Spasial-Temporal</span>
+                          <span class="flow-stage__desc">Distribusi, luas nominal, perubahan, dan frekuensi.</span>
+                          <span class="flow-stage__out">Luaran: peta, tabel, grafik</span>
+                        </button>
+                        <div class="research-flow__arrow research-flow__arrow--sm"></div>
+                        <button class="flow-stage flow-stage--quant" type="button" data-stage="7" aria-expanded="false">
+                          <span class="flow-stage__num">07</span>
+                          <span class="flow-stage__title">Analisis Curah Hujan</span>
+                          <span class="flow-stage__desc">Akumulasi 7 hari dan 30 hari ERA5-Land.</span>
+                          <span class="flow-stage__out">Luaran: konteks meteorologi</span>
+                        </button>
+                      </div>
+
+                      <div class="research-flow__track research-flow__track--qual">
+                        <div class="research-flow__track-head">Jalur 2 — Kualitatif</div>
+                        <button class="flow-stage flow-stage--qual" type="button" data-stage="8" aria-expanded="false">
+                          <span class="flow-stage__num">08</span>
+                          <span class="flow-stage__title">Analisis Data Wawancara</span>
+                          <span class="flow-stage__desc">Transkripsi, pengodean, tema, interpretasi, penyajian.</span>
+                          <span class="flow-stage__out">Luaran: temuan kualitatif</span>
+                        </button>
+                      </div>
+                    </div>
+
+                    <div class="research-flow__arrow"></div>
+
+                    <button class="flow-stage flow-stage--merge" type="button" data-stage="9" aria-expanded="false">
+                      <span class="flow-stage__num">09</span>
+                      <span class="flow-stage__title">Integrasi Hasil Penelitian</span>
+                      <span class="flow-stage__desc">Penggabungan hasil kuantitatif dan kualitatif secara deskriptif.</span>
+                      <span class="flow-stage__out">Luaran: interpretasi terpadu</span>
+                    </button>
+
+                    <div class="research-flow__arrow"></div>
+
+                    <button class="flow-stage flow-stage--merge" type="button" data-stage="10" aria-expanded="false">
+                      <span class="flow-stage__num">10</span>
+                      <span class="flow-stage__title">Penyajian Hasil melalui Dashboard</span>
+                      <span class="flow-stage__desc">Dashboard sistem informasi geospasial berbasis web.</span>
+                      <span class="flow-stage__out">Luaran: dashboard interaktif</span>
+                    </button>
+
+                    <div class="research-flow__arrow"></div>
+                    <div class="research-flow__node research-flow__node--conclusion">Kesimpulan dan Rekomendasi</div>
+                    <div class="research-flow__arrow"></div>
+                    <div class="research-flow__node research-flow__node--end">SELESAI</div>
+                  </div>
+
+                  <div class="flow-detail" data-flow-detail aria-live="polite"></div>
+
+                  <p class="method-note">Klik salah satu tahapan untuk melihat penjelasan, kegiatan, data, dan luaran secara lebih rinci. Warna teal menunjukkan jalur kuantitatif dan analisis data pendukung; warna oranye menunjukkan jalur kualitatif; warna navy menunjukkan tahap integrasi dan penyajian hasil.</p>
+
+                </section>
+
+                <!-- 11 Tools -->
+                <section class="method-section" id="perangkat-penelitian">
+                  <div class="method-section__head">
+                    <span class="method-section__num">11</span>
+                    <h2 class="method-section__title">Research Tools</h2>
+                  </div>
+                  <div class="tools-grid">
+                    <div class="tool-card"><span class="tool-card__name">ArcGIS Pro</span><span class="tool-card__desc">Pengolahan dan analisis data raster serta spasial.</span></div>
+                    <div class="tool-card"><span class="tool-card__name">Copernicus Data Space Ecosystem</span><span class="tool-card__desc">Sumber citra Sentinel-2.</span></div>
+                    <div class="tool-card"><span class="tool-card__name">ERA5-Land</span><span class="tool-card__desc">Sumber data curah hujan.</span></div>
+                    <div class="tool-card"><span class="tool-card__name">UAV</span><span class="tool-card__desc">Pengamatan visual kondisi kawasan muara.</span></div>
+                    <div class="tool-card"><span class="tool-card__name">Leaflet.js</span><span class="tool-card__desc">Visualisasi peta interaktif.</span></div>
+                    <div class="tool-card"><span class="tool-card__name">GeoJSON</span><span class="tool-card__desc">Format data spasial untuk peta web.</span></div>
+                    <div class="tool-card"><span class="tool-card__name">HTML, CSS, JavaScript</span><span class="tool-card__desc">Pengembangan dashboard.</span></div>
+                  </div>
+                </section>
+
+                <!-- 12 Limitations -->
+                <section class="method-section" id="batasan-metodologi">
+                  <div class="method-section__head">
+                    <span class="method-section__num">12</span>
+                    <h2 class="method-section__title">Research Limitations</h2>
+                  </div>
+                  <ol class="limit-list">
+                    <li>Identifikasi FMD berdasarkan anomali spektral tidak dapat memastikan jenis material secara spesifik.</li>
+                    <li>Resolusi spasial citra Sentinel-2 membatasi identifikasi objek berukuran kecil.</li>
+                    <li>Piksel tidak valid akibat awan dan bayangan awan tidak boleh dianggap sebagai bukti ketiadaan FMD.</li>
+                    <li>Luas nominal menggambarkan luas piksel yang memenuhi kriteria spektral, bukan luas fisik sampah.</li>
+                    <li>Data UAV digunakan sebagai referensi visual, bukan validasi langsung seluruh periode.</li>
+                    <li>Data curah hujan digunakan sebagai informasi pendukung, bukan pembuktian hubungan kausal.</li>
+                    <li>Wawancara dengan tujuh informan menggambarkan perspektif informan, bukan representasi statistik seluruh masyarakat.</li>
+                    <li>Temuan wawancara tidak dapat digunakan untuk memastikan dampak kesehatan atau kerugian ekonomi secara kuantitatif.</li>
+                  </ol>
+                </section>
+              </div>
+
+              <aside class="method-aside">
+                <div class="panel">
+                  <div class="panel__head">
+                    <p class="panel__title">Daftar isi</p>
+                  </div>
+                  <div class="panel__body panel__body--tight">
+                    <nav class="toc" aria-label="Daftar isi metodologi">
+                      <a href="#desain-penelitian"><span>01</span> Desain penelitian</a>
+                      <a href="#lokasi-penelitian"><span>02</span> Lokasi penelitian</a>
+                      <a href="#periode-pengamatan"><span>03</span> Periode pengamatan</a>
+                      <a href="#sumber-data"><span>04</span> Sumber data</a>
+                      <a href="#pengolahan-citra"><span>05</span> Pengolahan citra</a>
+                      <a href="#analisis-spasial-temporal"><span>06</span> Analisis spasial-temporal</a>
+                      <a href="#konteks-lingkungan"><span>07</span> Konteks lingkungan</a>
+                      <a href="#analisis-kualitatif"><span>08</span> Analisis kualitatif</a>
+                      <a href="#integrasi-data"><span>09</span> Integrasi data</a>
+                      <a href="#alur-penelitian"><span>10</span> Alur penelitian</a>
+                      <a href="#perangkat-penelitian"><span>11</span> Perangkat penelitian</a>
+                      <a href="#batasan-metodologi"><span>12</span> Batasan metodologi</a>
+                    </nav>
+                  </div>
+                </div>
+
+                <div class="panel">
+                  <div class="panel__head">
+                    <p class="panel__title">Istilah kunci</p>
+                  </div>
+                  <div class="panel__body">
+                    <div class="definition">
+                      <div class="definition__item">
+                        <span class="definition__term">Kandidat FMD</span>
+                        <span class="definition__desc">Area yang memenuhi ambang FDI &gt; 0,10 pada piksel perairan valid; bukan kepastian sampah plastik.</span>
+                      </div>
+                      <div class="definition__item">
+                        <span class="definition__term">FDI</span>
+                        <span class="definition__desc">Floating Debris Index; indeks utama identifikasi anomali spektral material terapung.</span>
+                      </div>
+                      <div class="definition__item">
+                        <span class="definition__term">AOI</span>
+                        <span class="definition__desc">Area of interest, batas wilayah analisis yang konsisten antar periode.</span>
+                      </div>
+                      <div class="definition__item">
+                        <span class="definition__term">Luas nominal</span>
+                        <span class="definition__desc">Luas piksel yang memenuhi kriteria spektral (20 m × 20 m).</span>
+                      </div>
+                      <div class="definition__item">
+                        <span class="definition__term">Convergent mixed methods</span>
+                        <span class="definition__desc">Dua jalur analisis terpisah yang diintegrasikan pada tahap interpretasi.</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="callout callout--warn">
+                  <span class="callout__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 4 3 20h18L12 4Z"/><path d="M12 10v4"/><path d="M12 17h.01"/></svg>
+                  </span>
+                  <p>
+                    <strong>Catatan metodologis.</strong> Ambang FDI &gt; 0,10 adalah kriteria operasional penelitian,
+                    bukan standar universal. Luas nominal bukan luas fisik sampah. Integrasi bersifat deskriptif.
+                  </p>
+                </div>
+              </aside>
+            </div>
+
+            <footer class="doc-foot">
+              <span><strong>Cisadane Research Dashboard</strong> · Metodologi penelitian</span>
+              <span>Sumber: Bab III skripsi · WIB</span>
+            </footer>
+          </div>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>

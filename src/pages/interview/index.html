@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wawancara — Cisadane Research Dashboard</title>
+    <meta
+      name="description"
+      content="Hasil wawancara kualitatif mengenai persepsi masyarakat dan pemangku kepentingan terhadap sampah laut di Muara Cisadane."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script type="module" src="/src/pages/interview/interview.js"></script>
+  </head>
+  <body data-page="interview">
+    <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+    <div class="app">
+      <aside class="sidebar" id="sidebar" data-sidebar aria-label="Navigasi dan identitas aplikasi"></aside>
+      <div class="scrim" data-scrim></div>
+
+      <div class="app__body">
+        <header class="topbar" data-topbar></header>
+
+        <main class="page" id="main">
+          <div class="page__inner">
+            <header class="page-head">
+              <p class="eyebrow">Catatan Lapangan · Wawancara</p>
+              <h1 class="page-head__title">Wawancara &amp; Perspektif Sosio-Lingkungan</h1>
+              <p class="page-head__desc">
+                Memahami dinamika lingkungan Muara Cisadane melalui pengalaman dan perspektif masyarakat
+                pesisir, nelayan, serta pemangku kepentingan. Wawancara ini menggali keberadaan sampah
+                terapung, perubahan kondisi lingkungan, dampak terhadap aktivitas masyarakat, dan upaya
+                pengelolaan sampah di kawasan pesisir.
+              </p>
+              <ul class="interview-meta-strip">
+                <li><strong>Lokasi:</strong> Tanjung Burung, Muara Cisadane, Kabupaten Tangerang, Banten</li>
+                <li><strong>Metode:</strong> Wawancara semi-terstruktur</li>
+                <li><strong>Pendekatan:</strong> Analisis kualitatif dan analisis tematik</li>
+                <li><strong>Jumlah informan:</strong> 7 orang</li>
+              </ul>
+            </header>
+
+            <!-- A. Statistik informan -->
+            <section class="section" aria-labelledby="informant-title" data-groups="masyarakat,nelayan,uptd">
+              <div class="section-title" id="informant-title">
+                Interview Participants <span>Komposisi narasumber</span>
+              </div>
+              <div class="grid grid--3" data-informant-stats></div>
+              <div class="panel">
+                <div class="panel__head">
+                  <div>
+                    <p class="panel__title">Komposisi informan</p>
+                    <p class="panel__sub">Total 7 informan · wawancara semi-terstruktur</p>
+                  </div>
+                </div>
+                <div class="panel__body">
+                  <div class="composition" data-composition></div>
+                </div>
+              </div>
+            </section>
+
+            <!-- B. Profil narasumber -->
+            <section class="section" aria-labelledby="profile-title" data-groups="masyarakat,nelayan,uptd">
+              <div class="section-title" id="profile-title">
+                Meet the Respondents <span>Profil narasumber</span>
+              </div>
+              <div class="grid grid--3" data-profiles></div>
+            </section>
+
+            <!-- C. Filter wawancara -->
+            <section class="section" aria-labelledby="filter-title">
+              <div class="section-title" id="filter-title">
+                Filter wawancara <span>Sesuaikan tampilan</span>
+              </div>
+              <div class="filter-bar">
+                <label class="field">
+                  <span class="field__label">Kelompok informan</span>
+                  <select class="select" data-filter-group>
+                    <option value="all">Semua kelompok</option>
+                    <option value="masyarakat">Masyarakat</option>
+                    <option value="nelayan">Nelayan</option>
+                    <option value="uptd">UPTD</option>
+                  </select>
+                </label>
+                <label class="field">
+                  <span class="field__label">Tema wawancara</span>
+                  <select class="select" data-filter-theme>
+                    <option value="all">Semua tema</option>
+                    <option value="keberadaan">Keberadaan dan Pergerakan Sampah Laut</option>
+                    <option value="dampak">Dampak Sosial dan Ekonomi</option>
+                    <option value="kesehatan">Persepsi Kesehatan dan Kondisi Lingkungan</option>
+                    <option value="pengelolaan">Pengelolaan Sampah dan Peran Pemangku Kepentingan</option>
+                  </select>
+                </label>
+              </div>
+            </section>
+
+            <!-- D. Temuan wawancara (insight cards) -->
+            <section class="section" aria-labelledby="findings-title">
+              <div class="section-title" id="findings-title">
+                Temuan wawancara <span>Empat kategori utama</span>
+              </div>
+              <div class="grid grid--2" data-interview-findings></div>
+            </section>
+
+            <!-- E. Community Perspectives -->
+            <section class="section" aria-labelledby="community-title" data-groups="masyarakat">
+              <div class="section-title" id="community-title">
+                Community Perspectives <span>Suara Masyarakat di Kawasan Pesisir Muara Cisadane</span>
+              </div>
+
+              <article class="narrative-card">
+                <h3 class="narrative-card__title">4.1 Kondisi Lingkungan dan Perubahan Kawasan Pesisir</h3>
+                <ul class="narrative-card__list">
+                  <li>Informan masyarakat menyampaikan bahwa kawasan mangrove yang sebelumnya diperkirakan sekitar 6 hektare kini tersisa sekitar 4–5 hektare.</li>
+                  <li>Kegiatan pembibitan dan penanaman mangrove telah dilakukan sejak sekitar tahun 2012.</li>
+                  <li>Tingkat keberhasilan tumbuh mangrove diperkirakan sekitar 40–50% berdasarkan pengalaman informan.</li>
+                  <li>Informan menyampaikan kekhawatiran terhadap perubahan kawasan pesisir dan alih fungsi lahan.</li>
+                </ul>
+                <p class="narrative-card__note">
+                  Catatan: angka tersebut merupakan estimasi berdasarkan keterangan narasumber, bukan hasil pengukuran langsung penelitian.
+                </p>
+              </article>
+
+              <article class="narrative-card">
+                <h3 class="narrative-card__title">4.2 Persepsi terhadap Keberadaan Sampah Laut</h3>
+                <ul class="narrative-card__list">
+                  <li>Masyarakat mengamati bahwa sampah di sekitar muara terlihat berkurang dalam sekitar dua tahun terakhir.</li>
+                  <li>Informan mengaitkan pengurangan tersebut dengan keberadaan kapal Interceptor yang menangkap sebagian sampah terapung.</li>
+                  <li>Masyarakat menyampaikan bahwa belum tersedia data lengkap yang dapat digunakan untuk memastikan perubahan jumlah sampah secara keseluruhan.</li>
+                </ul>
+                <p class="narrative-card__note">
+                  Informasi ini disajikan sebagai persepsi masyarakat, bukan hasil pengukuran kuantitatif.
+                </p>
+              </article>
+
+              <article class="narrative-card">
+                <h3 class="narrative-card__title">4.3 Kesadaran dan Partisipasi Masyarakat</h3>
+                <ul class="narrative-card__list">
+                  <li>Kegiatan bersih-bersih lingkungan.</li>
+                  <li>Keterlibatan masyarakat dalam komunitas lingkungan.</li>
+                  <li>Kegiatan pembibitan dan penanaman mangrove.</li>
+                  <li>Pengelolaan bank sampah.</li>
+                  <li>TPS 3R Tanjung Burung.</li>
+                  <li>Tantangan dalam meningkatkan partisipasi masyarakat.</li>
+                  <li>Pentingnya edukasi dan perubahan perilaku dalam pengelolaan sampah.</li>
+                </ul>
+                <p class="narrative-card__note">
+                  Pandangan Pak Sulaeman: kegiatan bersih-bersih perlu diikuti perubahan perilaku masyarakat
+                  dalam kehidupan sehari-hari, bukan hanya kegiatan sesaat.
+                </p>
+              </article>
+
+              <article class="narrative-card">
+                <h3 class="narrative-card__title">4.4 Kolaborasi Pengelolaan Lingkungan</h3>
+                <p class="narrative-card__text">
+                  Keterlibatan yang disebutkan informan meliputi: Komunitas masyarakat Tanjung Burung,
+                  Bank Sampah, DLHK Kabupaten Tangerang, The Ocean Cleanup, Bumi Pertiwi Asri, serta pihak
+                  pendukung program lingkungan.
+                </p>
+                <p class="narrative-card__text">
+                  Kerja sama tersebut berperan dalam kegiatan pengumpulan, pemilahan, pengangkutan sampah,
+                  dan pelestarian lingkungan sesuai informasi yang tersedia.
+                </p>
+              </article>
+            </section>
+
+            <!-- F. Fishermen Perspectives -->
+            <section class="section" aria-labelledby="fishermen-title" data-groups="nelayan">
+              <div class="section-title" id="fishermen-title">
+                Fishermen Perspectives <span>Pengalaman Nelayan terhadap Perubahan Kondisi Muara Cisadane</span>
+              </div>
+
+              <article class="narrative-card">
+                <h3 class="narrative-card__title">5.1 Sampah Terapung dan Aktivitas Penangkapan Ikan</h3>
+                <ul class="narrative-card__list">
+                  <li>Sampah terapung masih ditemukan di sekitar Muara Cisadane.</li>
+                  <li>Sampah dapat tersangkut pada jaring nelayan.</li>
+                  <li>Sampah dapat mengganggu baling-baling perahu.</li>
+                  <li>Gangguan tersebut dapat menghambat kegiatan penangkapan ikan.</li>
+                  <li>Sampah cenderung terlihat lebih banyak ketika terjadi banjir atau peningkatan aliran sungai.</li>
+                </ul>
+              </article>
+
+              <article class="narrative-card">
+                <h3 class="narrative-card__title">5.2 Perubahan Hasil Tangkapan Nelayan</h3>
+                <ul class="narrative-card__list">
+                  <li>Ikan kakap putih (barramundi) yang menurut pengalaman nelayan dahulu relatif mudah ditangkap, kini dianggap semakin jarang ditemukan.</li>
+                  <li>Udang, cumi-cumi, dan kepiting biru masih ditemukan di kawasan tersebut.</li>
+                  <li>Hasil tangkapan dipengaruhi musim dan kondisi perairan.</li>
+                  <li>Informan menyampaikan adanya perbedaan pengalaman hasil tangkapan dibandingkan sekitar 20 tahun sebelumnya.</li>
+                </ul>
+                <p class="narrative-card__note">
+                  Visualisasi berupa kartu cerita pengalaman nelayan. Penelitian tidak memiliki data statistik
+                  hasil tangkapan dan survei populasi ikan, sehingga tidak disimpulkan bahwa penurunan hasil
+                  tangkapan secara langsung disebabkan oleh sampah laut atau pencemaran.
+                </p>
+              </article>
+
+              <article class="narrative-card">
+                <h3 class="narrative-card__title">5.3 Pendangkalan dan Perubahan Kondisi Muara</h3>
+                <ul class="narrative-card__list">
+                  <li>Penumpukan lumpur yang bercampur dengan sampah.</li>
+                  <li>Terbentuknya area dangkal menyerupai pulau-pulau kecil atau daratan sementara.</li>
+                  <li>Perahu mengalami kesulitan keluar dan masuk muara, khususnya saat air surut.</li>
+                  <li>Perubahan kondisi fisik muara memengaruhi aktivitas masyarakat pesisir.</li>
+                </ul>
+              </article>
+
+              <article class="narrative-card">
+                <h3 class="narrative-card__title">5.4 Dampak terhadap Kondisi Sosial-Ekonomi</h3>
+                <ul class="narrative-card__list">
+                  <li>Gangguan aktivitas melaut.</li>
+                  <li>Risiko kerusakan jaring.</li>
+                  <li>Risiko kerusakan baling-baling perahu.</li>
+                  <li>Biaya perbaikan yang dapat ditanggung sendiri oleh nelayan.</li>
+                  <li>Gangguan terhadap kelancaran aktivitas mata pencaharian.</li>
+                </ul>
+                <p class="narrative-card__note">
+                  Tidak ada nilai kerugian finansial atau persentase penurunan pendapatan yang diarang.
+                </p>
+              </article>
+            </section>
+
+            <!-- G. Institutional Perspectives -->
+            <section class="section" aria-labelledby="institutional-title" data-groups="uptd">
+              <div class="section-title" id="institutional-title">
+                Institutional Perspectives <span>Pengelolaan Sungai dan Pergerakan Sampah dari Wilayah Hulu</span>
+              </div>
+              <p class="section-lead">
+                Profil: <strong>Sumarto, S.T.</strong> dan <strong>Dian Nurdiansyah</strong>, perwakilan UPTD
+                Bendung Cisadane.
+              </p>
+
+              <article class="narrative-card">
+                <h3 class="narrative-card__title">6.1 Asal dan Pergerakan Sampah</h3>
+                <ul class="narrative-card__list">
+                  <li>Sampah yang melewati Bendung Cisadane berasal dari wilayah hulu, termasuk wilayah Bogor.</li>
+                  <li>Sampah yang terbawa terdiri atas berbagai jenis, termasuk plastik dan material lainnya.</li>
+                  <li>Sampah mengikuti aliran sungai menuju wilayah hilir.</li>
+                  <li>Sampah cenderung lebih banyak ketika hujan dan terjadi peningkatan debit sungai.</li>
+                  <li>Pada kondisi normal atau kemarau panjang, sampah yang terlihat relatif lebih sedikit.</li>
+                </ul>
+              </article>
+
+              <article class="narrative-card">
+                <h3 class="narrative-card__title">6.2 Sistem Pengelolaan Sampah di Bendung</h3>
+                <ul class="narrative-card__list">
+                  <li>UPTD memiliki fokus utama pada pengaturan muka air untuk kebutuhan irigasi dan penggunaan air baku.</li>
+                  <li>Sampah yang melewati bendung umumnya dialirkan ke bagian hilir.</li>
+                  <li>Berdasarkan wawancara, fasilitas pengangkatan sampah di bendung masih terbatas.</li>
+                  <li>UPTD tidak memiliki pencatatan khusus mengenai volume atau berat sampah yang melewati bendung.</li>
+                  <li>Pencatatan yang dilakukan lebih berfokus pada debit air.</li>
+                </ul>
+              </article>
+
+              <article class="narrative-card">
+                <h3 class="narrative-card__title">6.3 Pengaruh Hujan dan Debit Sungai</h3>
+                <ul class="narrative-card__list">
+                  <li>Ketika hujan terjadi di wilayah hulu, aliran air membawa material sampah menuju hilir.</li>
+                  <li>Saat banjir, jumlah sampah yang terbawa dapat meningkat.</li>
+                  <li>Jenis sampah yang terbawa dapat beragam, termasuk sampah rumah tangga dan material berukuran lebih besar.</li>
+                  <li>Kondisi kemarau menyebabkan jumlah sampah yang terbawa relatif lebih sedikit menurut pengamatan informan.</li>
+                </ul>
+                <div class="flow-illustration" aria-label="Ilustrasi alur sampah">
+                  <span>Hulu Cisadane</span>
+                  <span class="flow-illustration__arrow">→</span>
+                  <span>Aliran Sungai</span>
+                  <span class="flow-illustration__arrow">→</span>
+                  <span>Bendung Cisadane</span>
+                  <span class="flow-illustration__arrow">→</span>
+                  <span>Wilayah Hilir</span>
+                  <span class="flow-illustration__arrow">→</span>
+                  <span>Muara Cisadane</span>
+                </div>
+                <p class="narrative-card__note">
+                  Ilustrasi ini hanya menjelaskan konteks aliran berdasarkan wawancara, bukan hasil pelacakan
+                  asal setiap sampah.
+                </p>
+              </article>
+
+              <article class="narrative-card">
+                <h3 class="narrative-card__title">6.4 Kewenangan dan Koordinasi Pengelolaan</h3>
+                <ul class="narrative-card__list">
+                  <li>Perbedaan kewenangan pengelolaan sungai dan penanganan sampah.</li>
+                  <li>Keterbatasan pencatatan volume sampah pada bendung.</li>
+                  <li>Keberadaan komunitas pengelola sampah terapung di wilayah hilir.</li>
+                  <li>Pentingnya koordinasi antara lembaga terkait.</li>
+                </ul>
+                <p class="narrative-card__note">
+                  UPTD tidak memiliki data berat atau volume sampah; pencatatan lebih berfokus pada debit air.
+                </p>
+              </article>
+            </section>
+
+            <!-- H. Health perception -->
+            <section class="section" aria-labelledby="health-title" data-groups="masyarakat,nelayan,uptd">
+              <div class="section-title" id="health-title">
+                Environmental &amp; Health Perception <span>Persepsi Kesehatan dan Kondisi Lingkungan</span>
+              </div>
+              <article class="narrative-card">
+                <p class="narrative-card__text">
+                  Menggabungkan perspektif masyarakat, nelayan, dan UPTD mengenai:
+                </p>
+                <ul class="narrative-card__list">
+                  <li>Kondisi kebersihan lingkungan.</li>
+                  <li>Persepsi terhadap pencemaran perairan.</li>
+                  <li>Kekhawatiran mengenai kondisi kesehatan.</li>
+                  <li>Pengaruh kondisi lingkungan terhadap kenyamanan masyarakat pesisir.</li>
+                </ul>
+                <p class="narrative-card__note">
+                  Hasil wawancara menggambarkan persepsi dan pengalaman informan, bukan hasil pemeriksaan
+                  medis atau pengukuran kualitas air.
+                </p>
+              </article>
+            </section>
+
+            <!-- I. Integration -->
+            <section class="section" aria-labelledby="integration-title">
+              <div class="section-title" id="integration-title">
+                Connecting Community Insights with Remote Sensing
+                <span>Integrasi Perspektif Sosio-Lingkungan</span>
+              </div>
+              <div class="grid grid--3">
+                <article class="integration-column">
+                  <h3 class="integration-column__title">Remote Sensing Findings</h3>
+                  <ul class="integration-column__list">
+                    <li>Pola distribusi kandidat FMD berdasarkan citra Sentinel-2.</li>
+                    <li>Perubahan luas nominal kandidat FMD.</li>
+                    <li>Perbedaan pola pada enam periode pengamatan.</li>
+                  </ul>
+                </article>
+                <article class="integration-column">
+                  <h3 class="integration-column__title">Community Perspectives</h3>
+                  <ul class="integration-column__list">
+                    <li>Pengalaman nelayan mengenai sampah terapung.</li>
+                    <li>Persepsi masyarakat terhadap kondisi lingkungan.</li>
+                    <li>Informasi UPTD mengenai aliran sampah dari hulu.</li>
+                    <li>Upaya pengelolaan sampah dan pelestarian mangrove.</li>
+                  </ul>
+                </article>
+                <article class="integration-column">
+                  <h3 class="integration-column__title">Socio-Environmental Interpretation</h3>
+                  <ul class="integration-column__list">
+                    <li>Hasil wawancara memberikan konteks sosial terhadap temuan spasial-temporal.</li>
+                    <li>Kondisi aliran sungai dan hujan menjadi konteks dalam memahami transportasi material terapung.</li>
+                    <li>Pengalaman masyarakat menggambarkan kondisi lingkungan yang dihadapi secara langsung.</li>
+                    <li>Kegiatan pengelolaan sampah menunjukkan adanya respons masyarakat dan pemangku kepentingan.</li>
+                  </ul>
+                </article>
+              </div>
+              <p class="narrative-card__note" style="margin-top: var(--space-4);">
+                Wawancara tidak membuktikan asal setiap poligon kandidat FMD atau hubungan sebab-akibat secara
+                langsung.
+              </p>
+            </section>
+
+            <!-- J. Galeri dokumentasi -->
+            <section class="section" aria-labelledby="gallery-title">
+              <div class="section-title" id="gallery-title">
+                Field Interview Documentation <span>Foto wawancara dan kondisi muara</span>
+              </div>
+              <div data-interview-gallery></div>
+            </section>
+
+            <footer class="doc-foot">
+              <span>
+                <strong>Catatan:</strong> transkrip wawancara belum diunggah ke sistem; kutipan hanya
+                ditampilkan setelah verifikasi dan persetujuan.
+              </span>
+              <span>Data kualitatif · WIB</span>
+            </footer>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <!-- Modal profil -->
+    <div class="profile-modal" data-profile-modal hidden>
+      <div class="profile-modal__backdrop" data-profile-close></div>
+      <div class="profile-modal__panel" role="dialog" aria-modal="true" aria-labelledby="profile-modal-title">
+        <button class="profile-modal__close" type="button" data-profile-close aria-label="Tutup">✕</button>
+        <div data-profile-modal-body></div>
+      </div>
+    </div>
+  </body>
+</html>

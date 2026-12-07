@@ -1,0 +1,125 @@
+{
+  "note": "PNG dihasilkan dari GeoTIFF RGB oleh scripts/build-raster-overlays.py (UTM 48S -> WGS84).",
+  "layers": [
+    {
+      "id": "rgb-j17",
+      "kind": "rgb",
+      "period": "J17",
+      "label": "Citra RGB J17",
+      "src": "/data/baseline/raster/RGB_J17.png",
+      "bounds": [
+        [
+          -6.023951,
+          106.624381
+        ],
+        [
+          -6.000116,
+          106.636041
+        ]
+      ],
+      "width": 256,
+      "height": 532,
+      "sourceFile": "tiff/RGB_J17.tif"
+    },
+    {
+      "id": "rgb-j21",
+      "kind": "rgb",
+      "period": "J21",
+      "label": "Citra RGB J21",
+      "src": "/data/baseline/raster/RGB_J21.png",
+      "bounds": [
+        [
+          -6.023951,
+          106.624381
+        ],
+        [
+          -6.000116,
+          106.636041
+        ]
+      ],
+      "width": 256,
+      "height": 532,
+      "sourceFile": "tiff/RGB_J21.tif"
+    },
+    {
+      "id": "rgb-j26",
+      "kind": "rgb",
+      "period": "J26",
+      "label": "Citra RGB J26",
+      "src": "/data/baseline/raster/RGB_J26.png",
+      "bounds": [
+        [
+          -6.023951,
+          106.624381
+        ],
+        [
+          -6.000116,
+          106.636041
+        ]
+      ],
+      "width": 256,
+      "height": 532,
+      "sourceFile": "tiff/RGB_J26.tif"
+    },
+    {
+      "id": "rgb-o17",
+      "kind": "rgb",
+      "period": "O17",
+      "label": "Citra RGB O17",
+      "src": "/data/baseline/raster/RGB_O17.png",
+      "bounds": [
+        [
+          -6.023951,
+          106.624381
+        ],
+        [
+          -6.000116,
+          106.636041
+        ]
+      ],
+      "width": 256,
+      "height": 532,
+      "sourceFile": "tiff/RGB_O17.tif"
+    },
+    {
+      "id": "rgb-o21",
+      "kind": "rgb",
+      "period": "O21",
+      "label": "Citra RGB O21",
+      "src": "/data/baseline/raster/RGB_O21.png",
+      "bounds": [
+        [
+          -6.023951,
+          106.624381
+        ],
+        [
+          -6.000116,
+          106.636041
+        ]
+      ],
+      "width": 256,
+      "height": 532,
+      "sourceFile": "tiff/RGB_O21.tif"
+    },
+    {
+      "id": "rgb-o26",
+      "kind": "rgb",
+      "period": "O26",
+      "label": "Citra RGB O26",
+      "src": "/data/baseline/raster/RGB_O26.png",
+      "bounds": [
+        [
+          -6.023916,
+          106.624452
+        ],
+        [
+          -6.000151,
+          106.63597
+        ]
+      ],
+      "width": 256,
+      "height": 532,
+      "sourceFile": "tiff/RGB_O26.tif"
+    }
+  ]
+}

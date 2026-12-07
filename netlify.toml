@@ -1,0 +1,69 @@
+[[redirects]]
+  from = "/fmd"
+  to = "/src/pages/fmd/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/fmd/"
+  to = "/src/pages/fmd/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/indices"
+  to = "/src/pages/indices/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/indices/"
+  to = "/src/pages/indices/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/temporal"
+  to = "/src/pages/temporal/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/temporal/"
+  to = "/src/pages/temporal/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/rainfall"
+  to = "/src/pages/rainfall/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/rainfall/"
+  to = "/src/pages/rainfall/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/field-documentation"
+  to = "/src/pages/field-documentation/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/field-documentation/"
+  to = "/src/pages/field-documentation/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/interview"
+  to = "/src/pages/interview/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/interview/"
+  to = "/src/pages/interview/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/methodology"
+  to = "/src/pages/methodology/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/methodology/"
+  to = "/src/pages/methodology/index.html"
+  status = 200

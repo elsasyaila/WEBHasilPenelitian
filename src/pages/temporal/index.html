@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Analisis Temporal — Cisadane Research Dashboard</title>
+    <meta
+      name="description"
+      content="Perbandingan sebaran Floating Marine Debris antar periode observasi 2017–2026."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script type="module" src="/src/pages/temporal/temporal.js"></script>
+  </head>
+  <body data-page="temporal">
+    <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+    <div class="app">
+      <aside class="sidebar" id="sidebar" data-sidebar aria-label="Navigasi dan identitas aplikasi"></aside>
+      <div class="scrim" data-scrim></div>
+
+      <div class="app__body">
+        <header class="topbar" data-topbar></header>
+
+        <main class="page" id="main">
+          <div class="page__inner">
+            <header class="page-head">
+              <p class="eyebrow">Data &amp; Observasi · Temporal</p>
+              <h1 class="page-head__title">Analisis Temporal</h1>
+              <p class="page-head__desc">
+                Enam periode pengamatan dibandingkan untuk membaca perubahan luas nominal kandidat
+                FMD antarperiode (Juli dan Oktober) serta antartahun pada area muara yang sama.
+              </p>
+            </header>
+
+            <section class="section" aria-labelledby="deret-title">
+              <div class="section-title" id="deret-title">
+                Deret periode analisis <span>Urutan tetap agar perbandingan konsisten</span>
+              </div>
+              <div class="step-rail" data-temporal-steps></div>
+            </section>
+
+            <section class="grid grid--stats" data-temporal-stats aria-label="Ringkasan perubahan"></section>
+
+            <section class="grid grid--split" aria-label="Grafik luas dan ringkasan perbandingan">
+              <div class="viz viz--tall">
+                <div class="viz__head">
+                  <div>
+                    <p class="viz__title">Luas nominal kandidat FMD per periode</p>
+                    <p class="viz__sub">Perbandingan luas nominal kandidat FMD pada enam periode pengamatan</p>
+                  </div>
+                  <span class="pill pill--outline" data-temporal-chart-state>0 periode</span>
+                </div>
+                <div class="viz__canvas" data-temporal-area-chart></div>
+                <div class="viz__foot">
+                  <span>Sumber: raster klasifikasi FMD (nominal_area_m2)</span>
+                  <span>Luas nominal piksel kandidat; bukan luas fisik sampah</span>
+                </div>
+              </div>
+
+              <div class="panel">
+                <div class="panel__head">
+                  <div>
+                    <p class="panel__title">Perubahan Luas Nominal Juli–Oktober</p>
+                    <p class="panel__sub">Perbandingan luas nominal kandidat FMD pada bulan yang sama</p>
+                  </div>
+                </div>
+                <div class="panel__body panel__body--tight">
+                  <div class="meta-list" data-temporal-pairs></div>
+                </div>
+                <div class="panel__foot">
+                  Perubahan dihitung dari luas nominal kandidat FMD; persentase relatif terhadap nilai Juli.
+                </div>
+              </div>
+            </section>
+
+            <section class="section" aria-labelledby="antar-tahun-title">
+              <div class="section-title" id="antar-tahun-title">
+                Perbandingan Luas Nominal Antar Tahun <span>Bulan yang sama pada tahun berbeda</span>
+              </div>
+              <div class="grid grid--split" aria-label="Perbandingan antar tahun">
+                <div class="viz viz--tall">
+                  <div class="viz__head">
+                    <div>
+                      <p class="viz__title">Perbandingan Bulan Juli</p>
+                      <p class="viz__sub">Luas nominal kandidat FMD pada Juli 2017, 2021, dan 2026</p>
+                    </div>
+                  </div>
+                  <div class="viz__canvas" data-temporal-july-chart></div>
+                </div>
+                <div class="viz viz--tall">
+                  <div class="viz__head">
+                    <div>
+                      <p class="viz__title">Perbandingan Bulan Oktober</p>
+                      <p class="viz__sub">Luas nominal kandidat FMD pada Oktober 2017, 2021, dan 2026</p>
+                    </div>
+                  </div>
+                  <div class="viz__canvas" data-temporal-october-chart></div>
+                </div>
+              </div>
+            </section>
+
+            <section class="section" aria-labelledby="temuan-title">
+              <div class="section-title" id="temuan-title">
+                Temuan Utama Analisis Temporal <span>Ringkasan hasil perhitungan</span>
+              </div>
+              <div class="panel">
+                <div class="panel__body">
+                  <ul class="finding-list">
+                    <li>Luas nominal tertinggi ditemukan pada Juli 2021 sebesar 21,40 ha, sedangkan terendah ditemukan pada Juli 2026 sebesar 5,04 ha.</li>
+                    <li>Perubahan Juli–Oktober menunjukkan penurunan pada 2017 dan 2021, tetapi peningkatan pada 2026.</li>
+                    <li>Kenaikan 82,5% pada 2026 perlu dibaca bersama nilai awalnya. Luas Oktober 2026 sebesar 9,20 ha masih lebih rendah dibandingkan seluruh periode 2017 dan 2021.</li>
+                  </ul>
+                </div>
+              </div>
+            </section>
+
+            <footer class="doc-foot">
+              <span><strong>Catatan metodologis:</strong> luas nominal menggambarkan cakupan piksel yang memenuhi kriteria operasional FDI &gt; 0,10 pada wilayah perairan valid. Nilai tersebut bukan pengukuran langsung terhadap luas fisik, jumlah, massa, maupun volume sampah laut.</span>
+              <span>Sumber: raster klasifikasi FMD · WIB</span>
+            </footer>
+          </div>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>

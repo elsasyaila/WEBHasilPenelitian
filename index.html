@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Overview — Cisadane Research Dashboard</title>
+    <meta
+      name="description"
+      content="Platform visualisasi penelitian sebaran Floating Marine Debris di Muara Cisadane: sebaran, indeks spektral, analisis temporal, curah hujan, dan dokumentasi lapangan."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script type="module" src="/src/pages/overview/overview.js"></script>
+  </head>
+  <body data-page="overview">
+    <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+    <div class="app">
+      <aside class="sidebar" id="sidebar" data-sidebar aria-label="Navigasi dan identitas aplikasi"></aside>
+      <div class="scrim" data-scrim></div>
+
+      <div class="app__body">
+        <header class="topbar" data-topbar></header>
+
+        <main class="page" id="main">
+          <div class="page__inner">
+            <!-- A. Hero — Research Identity -->
+            <section class="hero" aria-labelledby="overview-research-title">
+              <div class="hero__main">
+                <span class="hero__eyebrow">OVERVIEW • HASIL PENELITIAN</span>
+                <h1 class="hero__title" id="overview-research-title">
+                  Dinamika Spasial-Temporal Kandidat Sampah Laut Terapung di Muara Cisadane
+                </h1>
+                <p class="hero__lead">
+                  Integrasi Penginderaan Jauh dan Perspektif Sosio-Lingkungan untuk Mengkaji Potensi
+                  Floating Marine Debris (FMD). Lokasi kajian: Mulut Muara Cisadane, Kabupaten
+                  Tangerang, Banten, Indonesia. Periode pengamatan: 2017, 2021, dan 2026.
+                </p>
+                <div class="hero__chips">
+                  <span class="pill pill--teal">Remote Sensing</span>
+                  <span class="pill pill--outline">Marine Debris</span>
+                  <span class="pill pill--outline">Socio-Environmental Research</span>
+                </div>
+              </div>
+            </section>
+
+            <!-- B. Research at a Glance -->
+            <section class="section" aria-labelledby="overview-stats-title">
+              <header class="section-head">
+                <h2 class="section-title" id="overview-stats-title">
+                  Ringkasan Penelitian <span>Research at a Glance</span>
+                </h2>
+              </header>
+              <div class="grid grid--stats" data-overview-stats></div>
+            </section>
+
+            <!-- C+D. Spatial Distribution & Temporal Dynamics side by side -->
+            <section class="section section--compact" aria-labelledby="overview-spatial-temporal-title">
+              <header class="section-head">
+                <h2 class="section-title" id="overview-spatial-temporal-title">
+                  Distribusi Spasial & Dinamika Temporal <span>Spatial & Temporal</span>
+                </h2>
+              </header>
+              <div class="grid grid--map-chart">
+                <!-- Left: Map -->
+                <div class="panel panel--flush map-column">
+                  <div class="panel__head">
+                    <p class="panel__title">Distribusi Spasial Kandidat FMD</p>
+                    <p class="panel__sub">Spatial Distribution</p>
+                  </div>
+                  <div class="panel__body panel__body--tight">
+                    <p class="section-desc section-desc--sm">
+                      Peta interaktif sebaran kandidat FMD. Pilih tahun dan bulan untuk menampilkan
+                      layer periode yang sesuai.
+                    </p>
+                    <div class="map-filter-row map-filter-row--compact">
+                      <div class="filter-group">
+                        <span class="filter-group__label">Tahun</span>
+                        <div class="chip-row" data-overview-year-filter role="group" aria-label="Pilih tahun observasi"></div>
+                      </div>
+                      <div class="filter-group">
+                        <span class="filter-group__label">Bulan</span>
+                        <div class="chip-row" data-overview-month-filter role="group" aria-label="Pilih bulan observasi"></div>
+                      </div>
+                    </div>
+                    <div class="map-shell map-shell--tall" data-overview-map-shell>
+                      <div class="map-shell__canvas" data-map aria-label="Peta sebaran kandidat FMD"></div>
+                      <div class="map-toolbar">
+                        <button class="btn btn--sm" type="button" data-map-reset>
+                          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 0 0-14-4L4 9"/><path d="M4 5v4h4"/><path d="M4 13a8 8 0 0 0 14 4l2-2"/><path d="M20 19v-4h-4"/></svg>
+                          Reset tampilan
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- Right: Chart -->
+                <div class="panel panel--flush chart-column">
+                  <div class="panel__head">
+                    <p class="panel__title">Dinamika Temporal Luas Nominal</p>
+                    <p class="panel__sub">Temporal Dynamics</p>
+                  </div>
+                  <div class="panel__body panel__body--tight">
+                    <p class="section-desc section-desc--sm">
+                      Perbandingan luas nominal kandidat FMD (ha) antara Juli dan Oktober pada
+                      setiap tahun observasi.
+                    </p>
+                    <div class="viz viz--tall">
+                      <div class="viz__head">
+                        <div>
+                          <p class="viz__title">Luas nominal kandidat FMD per tahun</p>
+                          <p class="viz__sub">Klik batang untuk menyelaraskan peta dengan periode</p>
+                        </div>
+                        <span class="pill pill--outline">ha</span>
+                      </div>
+                      <div class="viz__canvas" data-overview-area-chart></div>
+                      <div class="viz__foot">
+                        <span>Sumber: hasil analisis penelitian · satuan hektare</span>
+                        <span>Biru/teal = Juli · Oranye = Oktober</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- Modules quick links -->
+            <section class="section section--compact" aria-labelledby="overview-modules-title">
+              <header class="section-head">
+                <h2 class="section-title" id="overview-modules-title">
+                  Modul Analisis <span>Buka modul</span>
+                </h2>
+              </header>
+              <div class="module-grid module-grid--compact" data-overview-modules></div>
+            </section>
+
+            <footer class="doc-foot">
+              <span><strong>Cisadane Research Dashboard</strong> · Overview penelitian</span>
+              <span>Sumber: GeoJSON baseline · WIB</span>
+            </footer>
+          </div>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>

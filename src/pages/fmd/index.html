@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sebaran FMD — Cisadane Research Dashboard</title>
+    <meta
+      name="description"
+      content="Sebaran sebaran Floating Marine Debris di Muara Cisadane per periode observasi."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script type="module" src="/src/pages/fmd/fmd.js"></script>
+  </head>
+  <body data-page="fmd">
+    <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+    <div class="app">
+      <aside class="sidebar" id="sidebar" data-sidebar aria-label="Navigasi dan identitas aplikasi"></aside>
+      <div class="scrim" data-scrim></div>
+
+      <div class="app__body">
+        <header class="topbar" data-topbar></header>
+
+        <main class="page" id="main">
+          <div class="page__inner">
+            <header class="page-head">
+              <p class="eyebrow">Data &amp; Observasi · FMD</p>
+              <h1 class="page-head__title">Sebaran sebaran Floating Marine Debris</h1>
+              <p class="page-head__desc">
+                Objek yang ditampilkan adalah sebaran hasil klasifikasi citra Sentinel-2, bukan
+                hasil verifikasi sampah plastik.
+              </p>
+            </header>
+
+            <div class="period-stack">
+              <div class="period-bar">
+                <span class="period-bar__label">Periode</span>
+                <div class="chip-row" data-period-filter role="group" aria-label="Pilih periode observasi"></div>
+                <div class="period-bar__spacer">
+                  <span class="period-status">
+                    <span class="status-dot status-dot--wait" data-period-dot aria-hidden="true"></span>
+                    <span data-period-status>Layer belum tersedia</span>
+                  </span>
+                </div>
+              </div>
+
+              <div class="freq-toggle-row">
+                <button type="button" class="freq-toggle" data-freq-toggle aria-pressed="false">
+                  Peta Frekuensi Kemunculan Sebaran FMD
+                </button>
+              </div>
+            </div>
+
+            <section class="grid grid--split" aria-label="Peta sebaran dan ringkasan periode">
+              <div class="map-shell" data-map-shell>
+                <div class="map-shell__canvas" data-map aria-label="Peta sebaran sebaran FMD"></div>
+                <div class="map-toolbar">
+                  <button class="btn btn--sm" type="button" data-map-reset>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 0 0-14-4L4 9"/><path d="M4 5v4h4"/><path d="M4 13a8 8 0 0 0 14 4l2-2"/><path d="M20 19v-4h-4"/></svg>
+                    Reset tampilan
+                  </button>
+                </div>
+              </div>
+
+              <div class="section" style="gap: var(--space-4)">
+                <div data-fmd-stats></div>
+
+                <div class="viz">
+                  <div class="viz__head">
+                    <div>
+                      <p class="viz__title" data-fmd-chart-title>Luas sebaran FMD per periode</p>
+                      <p class="viz__sub" data-fmd-chart-sub>Klik batang untuk menyelaraskan peta dengan periode</p>
+                    </div>
+                    <span class="pill pill--outline" data-fmd-area-count>0 periode</span>
+                  </div>
+                  <div class="viz__canvas" data-fmd-area-chart></div>
+                  <div class="viz__foot">
+                    <span data-fmd-chart-foot-src>Sumber: CSV nominal (kandidat FMD)</span>
+                    <span data-fmd-chart-foot-note>Jumlah luas poligon per periode</span>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+
+            <footer class="doc-foot">
+              <span><strong>Catatan:</strong> sebaran FMD memerlukan validasi lapangan sebelum ditafsirkan sebagai sampah plastik.</span>
+              <span>Sumber: GeoJSON baseline · WIB</span>
+            </footer>
+          </div>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,18 @@
+{
+  "rewrites": [
+    { "source": "/fmd", "destination": "/src/pages/fmd/index.html" },
+    { "source": "/fmd/", "destination": "/src/pages/fmd/index.html" },
+    { "source": "/indices", "destination": "/src/pages/indices/index.html" },
+    { "source": "/indices/", "destination": "/src/pages/indices/index.html" },
+    { "source": "/temporal", "destination": "/src/pages/temporal/index.html" },
+    { "source": "/temporal/", "destination": "/src/pages/temporal/index.html" },
+    { "source": "/rainfall", "destination": "/src/pages/rainfall/index.html" },
+    { "source": "/rainfall/", "destination": "/src/pages/rainfall/index.html" },
+    { "source": "/field-documentation", "destination": "/src/pages/field-documentation/index.html" },
+    { "source": "/field-documentation/", "destination": "/src/pages/field-documentation/index.html" },
+    { "source": "/interview", "destination": "/src/pages/interview/index.html" },
+    { "source": "/interview/", "destination": "/src/pages/interview/index.html" },
+    { "source": "/methodology", "destination": "/src/pages/methodology/index.html" },
+    { "source": "/methodology/", "destination": "/src/pages/methodology/index.html" }
+  ]
+}

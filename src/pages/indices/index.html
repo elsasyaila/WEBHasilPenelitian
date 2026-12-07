@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Indeks Spektral — Cisadane Research Dashboard</title>
+    <meta
+      name="description"
+      content="Perbandingan FDI, NDVI, dan NDWI dari citra Sentinel-2 untuk area muara Cisadane."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script type="module" src="/src/pages/indices/indices.js"></script>
+  </head>
+  <body data-page="indices">
+    <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+    <div class="app">
+      <aside class="sidebar" id="sidebar" data-sidebar aria-label="Navigasi dan identitas aplikasi"></aside>
+      <div class="scrim" data-scrim></div>
+
+      <div class="app__body">
+        <header class="topbar" data-topbar></header>
+
+        <main class="page" id="main">
+          <div class="page__inner">
+            <header class="page-head">
+              <p class="eyebrow">Data &amp; Observasi · Indeks</p>
+              <h1 class="page-head__title">Indeks spektral sebagai dasar interpretasi</h1>
+              <p class="page-head__desc">
+                FDI digunakan untuk menyorot material terapung, sedangkan NDVI dan NDWI menjadi
+                pembanding kondisi vegetasi dan badan air pada citra yang sama.
+              </p>
+            </header>
+
+            <div class="period-bar">
+              <span class="period-bar__label">Periode</span>
+              <div class="chip-row" data-index-period-filter role="group" aria-label="Pilih periode indeks"></div>
+              <div class="period-bar__spacer">
+                <span class="period-status">
+                  <span class="status-dot status-dot--live" aria-hidden="true"></span>
+                  <span>Layer poligon dari GeoJSON baseline</span>
+                </span>
+              </div>
+            </div>
+
+            <section class="section" aria-label="Peta hasil pengolahan indeks">
+              <div class="section-title">Peta hasil pengolahan</div>
+              <div class="chip-row" data-visual-layer-filter role="group" aria-label="Pilih layer peta" style="margin-bottom:var(--space-3)"></div>
+              <div class="map-shell" data-visual-map-shell>
+                <div class="map-shell__canvas" data-visual-map style="min-height: 520px" aria-label="Peta poligon indeks spektral"></div>
+                <div class="map-toolbar">
+                  <button class="btn btn--sm" type="button" data-visual-map-reset>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 0 0-14-4L4 9"/><path d="M4 5v4h4"/><path d="M4 13a8 8 0 0 0 14 4l2-2"/><path d="M20 19v-4h-4"/></svg>
+                    Reset tampilan
+                  </button>
+                </div>
+              </div>
+              <p class="panel__sub" data-visual-map-caption></p>
+            </section>
+
+            <footer class="doc-foot">
+              <span><strong>Catatan:</strong> Nilai indeks mengikuti hasil pengolahan GeoJSON baseline.</span>
+              <span>Sumber: GeoJSON baseline · WIB</span>
+            </footer>
+          </div>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Analisis Curah Hujan ERA5-Land — Cisadane Research Dashboard</title>
+    <meta
+      name="description"
+      content="Analisis curah hujan harian dan akumulasi ERA5-Land untuk penelitian Floating Marine Debris Muara Cisadane."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script type="module" src="/src/pages/rainfall/rainfall.js"></script>
+  </head>
+  <body data-page="rainfall">
+    <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+    <div class="app">
+      <aside class="sidebar" id="sidebar" data-sidebar aria-label="Navigasi dan identitas aplikasi"></aside>
+      <div class="scrim" data-scrim></div>
+
+      <div class="app__body">
+        <header class="topbar" data-topbar></header>
+
+        <main class="page" id="main">
+          <div class="page__inner">
+            <header class="page-head">
+              <p class="eyebrow">Data &amp; Observasi · Curah Hujan ERA5-Land</p>
+              <h1 class="page-head__title">Analisis curah hujan ERA5-Land</h1>
+            </header>
+            <section class="grid grid--stats" data-rain-stats aria-label="Ringkasan statistik curah hujan"></section>
+
+            <section class="grid grid--split" aria-label="Curah hujan dan diagram perbandingan">
+              <div class="viz viz--short">
+                <div class="viz__head">
+                  <div>
+                    <p class="viz__title" id="daily-title">Curah hujan harian</p>
+                    <p class="viz__sub">ERA5-Land · mm/hari</p>
+                  </div>
+                  <div style="display:flex;gap:var(--space-2);align-items:center;flex-wrap:nowrap">
+                    <input type="date" class="input" id="daily-start" data-daily-start style="width:auto;padding:4px 8px;font-size:11.5px" />
+                    <input type="date" class="input" id="daily-end" data-daily-end style="width:auto;padding:4px 8px;font-size:11.5px" />
+                    <button class="btn btn--ghost btn--sm" type="button" data-daily-apply>Terapkan</button>
+                    <button class="btn btn--ghost btn--sm" type="button" data-daily-reset>Reset</button>
+                  </div>
+                </div>
+                <div class="viz__canvas" data-daily-chart></div>
+                <div class="viz__foot">
+                  <span>Sumber: ERA5-Land · mm/hari</span>
+                  <span data-daily-count>0 hari</span>
+                </div>
+              </div>
+
+              <div class="viz viz--short">
+                <div class="viz__head">
+                  <div>
+                    <p class="viz__title" id="accum-title">Perbandingan akumulasi 7 dan 30 hari</p>
+                    <p class="viz__sub">Enam periode · ERA5-Land · mm</p>
+                  </div>
+                </div>
+                <div class="viz__canvas" data-accum-chart></div>
+                <div class="viz__foot">
+                  <span>Biru: 30 hari · Oranye: 7 hari</span>
+                </div>
+              </div>
+            </section>
+
+            <section class="panel" aria-labelledby="source-title">
+              <div class="panel__head">
+                <div>
+                  <p class="panel__title" id="source-title">Sumber data ERA5-Land</p>
+                  <p class="panel__sub">Konteks lingkungan, bukan bukti sebab-akibat</p>
+                </div>
+              </div>
+              <div class="panel__body panel__body--tight">
+                <div class="meta-list">
+                  <div class="meta-list__row"><span class="meta-list__key">Sumber</span><span class="meta-list__value">ERA5-Land (Copernicus Climate Data Store)</span></div>
+                  <div class="meta-list__row"><span class="meta-list__key">Variabel</span><span class="meta-list__value">Total precipitation (curah hujan)</span></div>
+                  <div class="meta-list__row"><span class="meta-list__key">Resolusi temporal</span><span class="meta-list__value">Harian</span></div>
+                  <div class="meta-list__row"><span class="meta-list__key">Satuan</span><span class="meta-list__value">mm (harian) dan mm (akumulasi 7/30 hari)</span></div>
+                  <div class="meta-list__row"><span class="meta-list__key">Peran analisis</span><span class="meta-list__value">Konteks kondisi hidrologi sekitar muara</span></div>
+                </div>
+              </div>
+            </section>
+
+
+            <footer class="doc-foot">
+              <span><strong>Catatan:</strong> curah hujan disajikan sebagai konteks lingkungan.</span>
+              <span>ERA5-Land · WIB</span>
+            </footer>
+          </div>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>

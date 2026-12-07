@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dokumentasi Penelitian — Cisadane Research Dashboard</title>
+    <meta
+      name="description"
+      content="Galeri foto kegiatan penelitian di Muara Cisadane sebagai dokumentasi visual kegiatan lapangan."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script type="module" src="/src/pages/field-documentation/field-documentation.js"></script>
+  </head>
+  <body data-page="field-documentation">
+    <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+    <div class="app">
+      <aside class="sidebar" id="sidebar" data-sidebar aria-label="Navigasi dan identitas aplikasi"></aside>
+      <div class="scrim" data-scrim></div>
+
+      <div class="app__body">
+        <header class="topbar" data-topbar></header>
+
+        <main class="page" id="main">
+          <div class="page__inner">
+            <header class="page-head">
+              <p class="eyebrow">Catatan Lapangan · Dokumentasi</p>
+              <h1 class="page-head__title">Dokumentasi penelitian</h1>
+            </header>
+
+            <section class="panel doc-upload" aria-labelledby="doc-upload-title">
+              <div class="panel__head">
+                <div>
+                  <p class="panel__title" id="doc-upload-title">Unggah foto</p>
+                  <p class="panel__sub">Satu atau banyak foto sekaligus · JPG, JPEG, PNG, WEBP, GIF, AVIF, BMP · maks. 15 MB per foto</p>
+                </div>
+                <span class="pill pill--outline" data-doc-total>0 foto</span>
+              </div>
+              <div class="panel__body">
+                <div class="doc-types" role="group" aria-label="Jenis dokumentasi">
+                  <span class="doc-types__label">Jenis dokumentasi</span>
+                  <div class="doc-segment">
+                    <button class="doc-segment__btn is-active" type="button" data-doc-type="sampah" aria-pressed="true">
+                      Foto sampah
+                    </button>
+                    <button class="doc-segment__btn" type="button" data-doc-type="acak" aria-pressed="false">
+                      Foto acak
+                    </button>
+                  </div>
+                  <p class="doc-types__hint" data-doc-type-hint>Tanpa keterangan.</p>
+                </div>
+
+                <div
+                  class="dropzone doc-dropzone"
+                  data-doc-dropzone
+                  role="button"
+                  tabindex="0"
+                  aria-label="Pilih atau tarik foto dokumentasi ke sini"
+                >
+                  <span class="dropzone__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="3" y="4" width="18" height="16" rx="2" />
+                      <circle cx="9" cy="10" r="1.6" />
+                      <path d="m4 18 5-5 4 4 3-3 4 4" />
+                    </svg>
+                  </span>
+                  <p class="dropzone__title">Tarik foto ke sini atau klik untuk memilih</p>
+                  <p class="dropzone__text">Bisa memilih beberapa berkas sekaligus. Format gambar umum didukung.</p>
+                  <input type="file" accept="image/jpeg,image/png,image/webp,image/gif,image/avif,image/bmp" multiple hidden data-doc-input />
+                </div>
+
+                <div data-doc-queue hidden></div>
+
+                <div class="upload-actions" data-doc-actions hidden>
+                  <span class="upload-actions__status" data-doc-status role="status" aria-live="polite"></span>
+                  <div class="upload-actions__buttons">
+                    <button class="btn btn--ghost" type="button" data-doc-clear>Bersihkan</button>
+                    <button class="btn btn--primary" type="button" data-doc-submit>Unggah foto</button>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <section class="panel" aria-labelledby="doc-gallery-title">
+              <div class="panel__head">
+                <div>
+                  <p class="panel__title" id="doc-gallery-title">Galeri dokumentasi</p>
+                  <p class="panel__sub">Klik foto untuk melihat ukuran penuh</p>
+                </div>
+                <span class="pill pill--outline" data-doc-count>0 foto</span>
+              </div>
+              <div class="panel__body">
+                <div data-doc-gallery></div>
+              </div>
+            </section>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <dialog class="doc-viewer" data-doc-viewer aria-label="Pratinjau foto dokumentasi">
+      <div class="doc-viewer__panel">
+        <img class="doc-viewer__image" data-doc-viewer-image alt="" />
+        <button class="doc-viewer__control doc-viewer__close" type="button" data-doc-viewer-close aria-label="Tutup pratinjau">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <path d="m6 6 12 12" />
+            <path d="m18 6-12 12" />
+          </svg>
+        </button>
+        <button class="doc-viewer__control doc-viewer__delete" type="button" data-doc-viewer-delete aria-label="Hapus foto">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 6h18" />
+            <path d="M8 6V4h8v2" />
+            <path d="M19 6l-1 14H6L5 6" />
+            <path d="M10 11v5M14 11v5" />
+          </svg>
+        </button>
+        <div class="doc-viewer__caption-bar" data-doc-viewer-caption-wrap hidden>
+          <p class="doc-viewer__caption" data-doc-viewer-caption></p>
+        </div>
+      </div>
+    </dialog>
+
+    <dialog class="doc-confirm" data-doc-confirm aria-labelledby="doc-confirm-title">
+      <form method="dialog" class="doc-confirm__panel">
+        <p class="doc-confirm__title" id="doc-confirm-title">Hapus foto ini?</p>
+        <p class="doc-confirm__text" data-doc-confirm-text></p>
+        <div class="doc-confirm__actions">
+          <button class="btn btn--ghost" type="button" data-doc-confirm-cancel>Batal</button>
+          <button class="btn btn--primary" type="submit" value="confirm">Hapus foto</button>
+        </div>
+      </form>
+    </dialog>
+  </body>
+</html>

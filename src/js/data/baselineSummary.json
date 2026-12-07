@@ -1,0 +1,293 @@
+{
+  "source": "/data/baseline/geojson",
+  "entries": [
+    {
+      "category": "fdi",
+      "period": "J17",
+      "file": "/data/baseline/geojson/FDI_J17.geojson",
+      "features": 1980,
+      "area_m2": 2179086,
+      "value": {
+        "min": -0.0728,
+        "mean": 0.0886,
+        "max": 0.5275
+      },
+      "quantiles": [
+        {
+          "value": 0.0093,
+          "color": "#8E9C00"
+        },
+        {
+          "value": 0.021,
+          "color": "#949A00"
+        },
+        {
+          "value": 0.0419,
+          "color": "#9F9700"
+        },
+        {
+          "value": 0.1061,
+          "color": "#C18C00"
+        },
+        {
+          "value": 0.3815,
+          "color": "#F73B00"
+        }
+      ],
+      "dominantColor": "#909B00",
+      "generatedAt": "2026-12-07T02:54:55.099Z"
+    },
+    {
+      "category": "fdi",
+      "period": "J21",
+      "file": "/data/baseline/geojson/FDI_J21.geojson",
+      "features": 1645,
+      "area_m2": 2891721,
+      "value": {
+        "min": -0.0841,
+        "mean": 0.1006,
+        "max": 0.5658
+      },
+      "quantiles": [
+        {
+          "value": -0.0236,
+          "color": "#81A000"
+        },
+        {
+          "value": 0.0141,
+          "color": "#939B00"
+        },
+        {
+          "value": 0.0342,
+          "color": "#9D9800"
+        },
+        {
+          "value": 0.1634,
+          "color": "#DA8400"
+        },
+        {
+          "value": 0.4553,
+          "color": "#F52900"
+        }
+      ],
+      "dominantColor": "#949A00",
+      "generatedAt": "2026-12-07T02:54:55.127Z"
+    },
+    {
+      "category": "fdi",
+      "period": "J26",
+      "file": "/data/baseline/geojson/FDI_J26.geojson",
+      "features": 841,
+      "area_m2": 2838164,
+      "value": {
+        "min": -0.0582,
+        "mean": 0.0325,
+        "max": 0.2936
+      },
+      "quantiles": [
+        {
+          "value": -0.0276,
+          "color": "#80A100"
+        },
+        {
+          "value": -0.0047,
+          "color": "#939B00"
+        },
+        {
+          "value": 0.0058,
+          "color": "#9D9800"
+        },
+        {
+          "value": 0.0572,
+          "color": "#C98A00"
+        },
+        {
+          "value": 0.187,
+          "color": "#F94900"
+        }
+      ],
+      "dominantColor": "#9D9800",
+      "generatedAt": "2026-12-07T02:54:55.135Z"
+    },
+    {
+      "category": "fdi",
+      "period": "O17",
+      "file": "/data/baseline/geojson/FDI_O17.geojson",
+      "features": 1841,
+      "area_m2": 2409762,
+      "value": {
+        "min": -0.1132,
+        "mean": 0.1094,
+        "max": 0.4823
+      },
+      "quantiles": [
+        {
+          "value": 0.0255,
+          "color": "#AC9300"
+        },
+        {
+          "value": 0.0759,
+          "color": "#C78B00"
+        },
+        {
+          "value": 0.0909,
+          "color": "#CE8800"
+        },
+        {
+          "value": 0.1099,
+          "color": "#D88500"
+        },
+        {
+          "value": 0.3158,
+          "color": "#F84300"
+        }
+      ],
+      "dominantColor": "#C38C00",
+      "generatedAt": "2026-12-07T02:54:55.171Z"
+    },
+    {
+      "category": "fdi",
+      "period": "O21",
+      "file": "/data/baseline/geojson/FDI_O21.geojson",
+      "features": 1299,
+      "area_m2": 2913480,
+      "value": {
+        "min": -0.0837,
+        "mean": 0.1143,
+        "max": 0.4537
+      },
+      "quantiles": [
+        {
+          "value": 0.0021,
+          "color": "#959A00"
+        },
+        {
+          "value": 0.0562,
+          "color": "#B59000"
+        },
+        {
+          "value": 0.072,
+          "color": "#BE8D00"
+        },
+        {
+          "value": 0.1457,
+          "color": "#E98000"
+        },
+        {
+          "value": 0.4108,
+          "color": "#F21300"
+        }
+      ],
+      "dominantColor": "#BA8F00",
+      "generatedAt": "2026-12-07T02:54:55.184Z"
+    },
+    {
+      "category": "fdi",
+      "period": "O26",
+      "file": "/data/baseline/geojson/FDI_O26.geojson",
+      "features": 864,
+      "area_m2": 2838162,
+      "value": {
+        "min": -0.0436,
+        "mean": 0.0523,
+        "max": 0.4621
+      },
+      "quantiles": [
+        {
+          "value": -0.0354,
+          "color": "#6AA700"
+        },
+        {
+          "value": -0.0196,
+          "color": "#73A400"
+        },
+        {
+          "value": 0.0036,
+          "color": "#81A000"
+        },
+        {
+          "value": 0.1125,
+          "color": "#C48B00"
+        },
+        {
+          "value": 0.3029,
+          "color": "#F94C00"
+        }
+      ],
+      "dominantColor": "#6CA700",
+      "generatedAt": "2026-12-07T02:54:55.193Z"
+    },
+    {
+      "category": "fmd_classification",
+      "period": "J17",
+      "file": "/data/baseline/geojson/FMD_J17.geojson",
+      "features": 18,
+      "area_m2": 206955,
+      "pixels": 514,
+      "nominal_area_ha": 20.56,
+      "nominal_area_m2": 205600,
+      "dominantColor": "#C000A0",
+      "generatedAt": "2026-12-07T02:54:55.194Z"
+    },
+    {
+      "category": "fmd_classification",
+      "period": "J21",
+      "file": "/data/baseline/geojson/FMD_J21.geojson",
+      "features": 40,
+      "area_m2": 215410,
+      "pixels": 535,
+      "nominal_area_ha": 21.4,
+      "nominal_area_m2": 214000,
+      "dominantColor": "#C000A0",
+      "generatedAt": "2026-12-07T02:54:55.195Z"
+    },
+    {
+      "category": "fmd_classification",
+      "period": "J26",
+      "file": "/data/baseline/geojson/FMD_J26.geojson",
+      "features": 47,
+      "area_m2": 50732,
+      "pixels": 126,
+      "nominal_area_ha": 5.04,
+      "nominal_area_m2": 50400,
+      "dominantColor": "#C000A0",
+      "generatedAt": "2026-12-07T02:54:55.195Z"
+    },
+    {
+      "category": "fmd_classification",
+      "period": "O17",
+      "file": "/data/baseline/geojson/FMD_O17.geojson",
+      "features": 41,
+      "area_m2": 153403,
+      "pixels": 381,
+      "nominal_area_ha": 15.24,
+      "nominal_area_m2": 152400,
+      "dominantColor": "#C000A0",
+      "generatedAt": "2026-12-07T02:54:55.196Z"
+    },
+    {
+      "category": "fmd_classification",
+      "period": "O21",
+      "file": "/data/baseline/geojson/FMD_O21.geojson",
+      "features": 29,
+      "area_m2": 178369,
+      "pixels": 443,
+      "nominal_area_ha": 17.72,
+      "nominal_area_m2": 177200,
+      "dominantColor": "#C000A0",
+      "generatedAt": "2026-12-07T02:54:55.197Z"
+    },
+    {
+      "category": "fmd_classification",
+      "period": "O26",
+      "file": "/data/baseline/geojson/FMD_O26.geojson",
+      "features": 43,
+      "area_m2": 92607,
+      "pixels": 230,
+      "nominal_area_ha": 9.2,
+      "nominal_area_m2": 92000,
+      "dominantColor": "#C000A0",
+      "generatedAt": "2026-12-07T02:54:55.197Z"
+    }
+  ]
+}
