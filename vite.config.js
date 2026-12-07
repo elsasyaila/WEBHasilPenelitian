@@ -49,7 +49,7 @@ function cleanPageUrls() {
 }
 
 export default defineConfig({
-  base: '/',
+  base: process.env.BASE_PATH || '/',
   plugins: [cleanPageUrls(), localDocumentationApi(), localRainfallApi()],
   build: {
     outDir: 'dist',
