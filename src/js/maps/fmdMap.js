@@ -1,5 +1,5 @@
 /**
- * Peta sebaran sebaran FMD per periode.
+ * Peta sebaran FMD per periode.
  *
  * Peta dasar selalu citra satelit Esri. Bila periode punya citra RGB hasil
  * ekspor GeoTIFF, citra itu ditumpuk di atas basemap dan di bawah poligon;
