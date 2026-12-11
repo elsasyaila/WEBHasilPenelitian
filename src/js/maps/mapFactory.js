@@ -54,6 +54,32 @@ export function createBaseMap(element, { center = DEFAULT_VIEW.center, zoom = DE
     new ResizeObserver(() => map.invalidateSize({ animate: false })).observe(element);
   }
 
+  // Mode layar penuh untuk peta: tombol [data-map-fullscreen] pada shell.
+  const shell = element.closest('.map-shell') || element.parentElement;
+  const fsButton = shell?.querySelector('[data-map-fullscreen]');
+  const toggleFullscreen = () => {
+    const doc = document;
+    const isFull = !!(doc.fullscreenElement || doc.webkitFullscreenElement);
+    if (isFull) {
+      (doc.exitFullscreen || doc.webkitExitFullscreen)?.call(doc);
+    } else if (shell) {
+      (shell.requestFullscreen || shell.webkitRequestFullscreen)?.call(shell);
+    }
+  };
+  fsButton?.addEventListener('click', toggleFullscreen);
+  const onFullscreenChange = () => {
+    map.invalidateSize({ animate: false });
+    if (fsButton) {
+      const isFull = !!(document.fullscreenElement || document.webkitFullscreenElement);
+      const labelNode = fsButton.childNodes[fsButton.childNodes.length - 1];
+      if (labelNode && labelNode.nodeType === Node.TEXT_NODE) {
+        labelNode.nodeValue = isFull ? ' Keluar' : ' Layar penuh';
+      }
+    }
+  };
+  document.addEventListener('fullscreenchange', onFullscreenChange);
+  document.addEventListener('webkitfullscreenchange', onFullscreenChange);
+
   return map;
 }
 
