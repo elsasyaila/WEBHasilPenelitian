@@ -57,28 +57,64 @@ export function createBaseMap(element, { center = DEFAULT_VIEW.center, zoom = DE
   // Mode layar penuh untuk peta: tombol [data-map-fullscreen] pada shell.
   const shell = element.closest('.map-shell') || element.parentElement;
   const fsButton = shell?.querySelector('[data-map-fullscreen]');
+  let cssFullscreen = false;
+
+  function setFullscreenLabel(isFull) {
+    if (!fsButton) return;
+    const labelNode = fsButton.childNodes[fsButton.childNodes.length - 1];
+    if (labelNode && labelNode.nodeType === Node.TEXT_NODE) {
+      labelNode.nodeValue = isFull ? ' Keluar' : ' Layar penuh';
+    }
+  }
+
+  function applyCssFullscreen(active) {
+    if (!shell) return;
+    cssFullscreen = active;
+    shell.classList.toggle('is-fullscreen', active);
+    document.body.classList.toggle('map-fullscreen-active', active);
+    setFullscreenLabel(active);
+    requestAnimationFrame(() => map.invalidateSize({ animate: false }));
+  }
+
+  const hasNativeFullscreen = Boolean(
+    shell && (shell.requestFullscreen || shell.webkitRequestFullscreen),
+  );
+
   const toggleFullscreen = () => {
     const doc = document;
-    const isFull = !!(doc.fullscreenElement || doc.webkitFullscreenElement);
-    if (isFull) {
-      (doc.exitFullscreen || doc.webkitExitFullscreen)?.call(doc);
-    } else if (shell) {
-      (shell.requestFullscreen || shell.webkitRequestFullscreen)?.call(shell);
+    const nativeActive = !!(doc.fullscreenElement || doc.webkitFullscreenElement);
+    if (hasNativeFullscreen) {
+      if (nativeActive || cssFullscreen) {
+        if (cssFullscreen) applyCssFullscreen(false);
+        else (doc.exitFullscreen || doc.webkitExitFullscreen)?.call(doc);
+      } else {
+        try {
+          const req = (shell.requestFullscreen || shell.webkitRequestFullscreen)?.call(shell);
+          if (req && typeof req.then === 'function') {
+            req.catch(() => applyCssFullscreen(true));
+          }
+        } catch {
+          applyCssFullscreen(true);
+        }
+      }
+      return;
     }
+    applyCssFullscreen(!cssFullscreen);
   };
   fsButton?.addEventListener('click', toggleFullscreen);
+
   const onFullscreenChange = () => {
+    const nativeActive = !!(document.fullscreenElement || document.webkitFullscreenElement);
     map.invalidateSize({ animate: false });
-    if (fsButton) {
-      const isFull = !!(document.fullscreenElement || document.webkitFullscreenElement);
-      const labelNode = fsButton.childNodes[fsButton.childNodes.length - 1];
-      if (labelNode && labelNode.nodeType === Node.TEXT_NODE) {
-        labelNode.nodeValue = isFull ? ' Keluar' : ' Layar penuh';
-      }
-    }
+    setFullscreenLabel(nativeActive || cssFullscreen);
   };
   document.addEventListener('fullscreenchange', onFullscreenChange);
   document.addEventListener('webkitfullscreenchange', onFullscreenChange);
+
+  // Fallback: tombol Esc untuk keluar dari mode CSS fullscreen.
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && cssFullscreen) applyCssFullscreen(false);
+  });
 
   return map;
 }
