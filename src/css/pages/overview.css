@@ -43,17 +43,19 @@
   letter-spacing: -0.03em;
   color: #ffffff;
   max-width: 100%;
-  text-align: justify;
-  text-justify: inter-word;
+  text-align: left;
   padding-left: 0;
+  word-break: break-word;
+  overflow-wrap: anywhere;
 }
 
 .hero__lead {
   font-size: 13.5px;
   max-width: 100%;
-  text-align: justify;
-  text-justify: inter-word;
+  text-align: left;
   line-height: 1.7;
+  word-break: break-word;
+  overflow-wrap: anywhere;
   color: #a9c0cf;
 }
 

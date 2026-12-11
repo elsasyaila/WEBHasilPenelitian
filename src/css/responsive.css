@@ -258,3 +258,59 @@
     max-width: none;
   }
 }
+
+/* Overview: padding horizontal lebih kecil di mobile --------------------- */
+
+@media (max-width: 720px) {
+  [data-page="overview"] .page__inner {
+    padding-left: var(--space-4);
+    padding-right: var(--space-4);
+  }
+
+  [data-page="overview"] .hero {
+    padding-left: var(--space-4);
+    padding-right: var(--space-4);
+  }
+}
+
+/* Safeguard layar sangat kecil ------------------------------------------- */
+
+@media (max-width: 480px) {
+  html,
+  body {
+    overflow-x: hidden;
+  }
+
+  .map-legend {
+    min-width: 0;
+    max-width: calc(100% - 2 * var(--space-3));
+  }
+
+  .toast {
+    min-width: 0;
+    max-width: calc(100vw - 2 * var(--space-4));
+  }
+
+  .layer-panel {
+    width: min(208px, calc(100vw - 2 * var(--space-3)));
+  }
+
+  .topbar__title {
+    font-size: 14px;
+  }
+}
+
+/* Target sentuh lebih nyaman di mobile ------------------------------------ */
+
+@media (max-width: 720px) {
+  .btn,
+  .chip,
+  .tab {
+    min-height: 40px;
+  }
+
+  .topbar__menu {
+    min-width: 40px;
+    min-height: 40px;
+  }
+}
